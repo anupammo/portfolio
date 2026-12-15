@@ -292,245 +292,303 @@
             fill: currentColor;
             display: block;
         }
+        /* Print layout: A4, sections may flow across pages, items stay whole */
+        @media print {
+            @page { size: A4; margin: 12mm 14mm; }
+            body { max-width: none; padding: 0; line-height: 1.4; }
+            .resume-header { padding: 0 0 8px; margin-bottom: 10px; }
+            .title { margin-bottom: 6px; font-size: 16px; }
+            .contact-info { gap: 4px 12px; }
+            .section { page-break-inside: auto; break-inside: auto; margin-bottom: 12px; }
+            .section-title { margin-bottom: 8px; font-size: 16px; break-after: avoid; }
+            .section > p { font-size: 15px; }
+            .experience-item, .education-item, .project-item { margin-bottom: 8px; break-inside: avoid; }
+            .job-header { margin-bottom: 1px; }
+            .experience-item .job-header > div:first-child, .education-item .job-header > div:first-child { font-size: 15px; }
+            .skills-container { grid-template-columns: repeat(3, 1fr); gap: 4px 10px; }
+            .skill-category { margin-bottom: 4px; }
+            .skill-list { gap: 3px; }
+            .skill-tag { padding: 1px 6px; }
+            .project-title, .project-role, .project-tech { margin-bottom: 1px; }
+            .projects-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+            .project-card { padding: 8px; }
+        }
     </style>
 </head>
 <body>
     <!-- ATS Keywords - Hidden but parsable by ATS systems -->
     <div class="keywords">
-        Full Stack Developer, Consultant, Project Manager, Tech Lead, JavaScript, TypeScript, ReactJS, Node.js, PHP, Python, HTML, CSS, Bootstrap, WordPress, Magento, CodeIgniter, Laravel, MySQL, MongoDB, AWS, GCP, Agile Methodology, SEO, Digital Marketing, Web Development, Frontend Development, Backend Development, JAMstack, MERN Stack, LAMP Stack, Team Management, Resource Management, Risk Analysis, Product Development, E-commerce, Shopify, WooCommerce, REST API, Git, GitHub, CI/CD, Responsive Design, UI/UX, Software Development, Application Development, System Design, Technical Consulting, Freelance Developer, Remote Work, JAMstack Developer, Senior Web Developer, System Designer, Faculty Head, Coordinator, APIT, BCA, CTTC, MCA, Preferred Freelancer, Mentors Without Borders, WBSSA, Bengali, Hindi, English
+        Full-Stack Developer, Senior Software Developer, Next.js, React, TypeScript, JavaScript, Tailwind CSS, Bootstrap, HTML5, CSS3, PWAs, Node.js, PHP, CodeIgniter, REST APIs, PostgreSQL, MySQL, Prisma, Drizzle, WordPress Plugins, WordPress Themes, WooCommerce, Chrome Extensions, Playwright, Vitest, Accessibility Testing, Git, GitHub, Vercel, Neon, CI/CD, Site Audits, Schema Markup, Core Web Vitals, Search Console, Laravel, Shopify, Magento, Drupal, Joomla, Wix, Velo, Hydrogen, AngularJS, SCSS, ASP, Java, MongoDB, MSSQL, MariaDB, AWS, GCP, Docker, Jira, Asana, cPanel
     </div>
 
     <header class="resume-header">
         <h1 class="name">Anupam Mondal</h1>
-        <div class="title">Full Stack Developer & Technical Consultant | 5-Star Rated Preferred Freelancer</div>
+        <div class="title">Full-Stack Developer | Next.js, TypeScript, WordPress, Chrome Extensions, Technical SEO</div>
         <div class="contact-info">
-            <div class="contact-item">📍 Mettari, Protapnagar, Sonarpur, West Bengal, India</div>
-            <div class="contact-item">📞 <a href="tel:+919474460058">(947) 446-0058</a></div>
+            <div class="contact-item">📍 Kolkata, India (UTC+5:30)</div>
+            <div class="contact-item">📞 <a href="tel:+919474460058">+91 94744 60058</a></div>
             <div class="contact-item">✉️ <a href="mailto:a09051985@gmail.com">a09051985@gmail.com</a></div>
             <div class="contact-item">🌐 <a href="https://anupammondal.in" target="_blank" rel="noopener">anupammondal.in</a></div>
+            <div class="contact-item">💻 <a href="https://github.com/anupammo" target="_blank" rel="noopener">github.com/anupammo</a></div>
+            <div class="contact-item">💼 <a href="https://www.linkedin.com/in/anupammondal" target="_blank" rel="noopener">linkedin.com/in/anupammondal</a></div>
         </div>
     </header>
 
     <section class="section">
         <h2 class="section-title">Professional Summary</h2>
-        <p>Experienced Full Stack Developer and Technical Consultant with 13+ years of expertise in web development, project management, and digital solutions. Proven track record of delivering high-quality software solutions for international clients across various industries. Specialized in JavaScript frameworks, PHP development, e-commerce platforms, and SEO optimization. Strong leadership skills with experience managing cross-functional teams and driving project success from conception to deployment.</p>
-    </section>
-
-    <section class="section">
-        <h2 class="section-title">Work Experience</h2>
-        
-        <div class="experience-item">
-            <div class="job-header">
-                <div>
-                    <div class="company">TechEva FZCO, UAE</div>
-                    <div class="job-title">JAMstack Developer</div>
-                </div>
-                <div class="duration">Jan 2025 - Mar 2025</div>
-            </div>
-        </div>
-        
-        <div class="experience-item">
-            <div class="job-header">
-                <div>
-                    <div class="company">Velocity Media, Australia</div>
-                    <div class="job-title">Senior Web Developer</div>
-                </div>
-                <div class="duration">Dec 2023 - Apr 2024</div>
-            </div>
-        </div>
-        
-        <div class="experience-item">
-            <div class="job-header">
-                <div>
-                    <div class="company">Solid Dot, Coimbatore</div>
-                    <div class="job-title">Senior Web Developer</div>
-                </div>
-                <div class="duration">Nov 2022 - Aug 2023</div>
-            </div>
-        </div>
-        
-        <div class="experience-item">
-            <div class="job-header">
-                <div>
-                    <div class="company">Krins Life Sciences, Canada</div>
-                    <div class="job-title">Project Manager / Consultant</div>
-                </div>
-                <div class="duration">2019 - 2022</div>
-            </div>
-            <div class="job-description">
-                Managed brand development, SEO strategy, and digital marketing initiatives. Coordinated cross-functional teams for product development and growth strategies.
-            </div>
-        </div>
-        
-        <div class="experience-item">
-            <div class="job-header">
-                <div>
-                    <div class="company">Preferred Freelancer Platform</div>
-                    <div class="job-title">Full Stack Developer</div>
-                </div>
-                <div class="duration">2016 - 2024</div>
-            </div>
-            <div class="job-description">
-                5-star rated preferred freelancer with successful completion of 50+ projects for international clients. Specialized in custom web applications, e-commerce solutions, and digital marketing implementations.
-            </div>
-        </div>
-        
-        <div class="experience-item">
-            <div class="job-header">
-                <div>
-                    <div class="company">TATA INTERACTIVE</div>
-                    <div class="job-title">System Designer</div>
-                </div>
-                <div class="duration">Apr 2016 - Nov 2016</div>
-            </div>
-        </div>
-        
-        <div class="experience-item">
-            <div class="job-header">
-                <div>
-                    <div class="company">Pyramids Consultancy, Kolkata</div>
-                    <div class="job-title">Tech Lead</div>
-                </div>
-                <div class="duration">May 2015 - Jan 2016</div>
-            </div>
-        </div>
-        
-        <div class="experience-item">
-            <div class="job-header">
-                <div>
-                    <div class="company">Softech ERP Solution, WB</div>
-                    <div class="job-title">Web Developer</div>
-                </div>
-                <div class="duration">Aug 2012 - Apr 2016</div>
-            </div>
-        </div>
+        <p>Full-stack developer who has built for the web since 2012 and freelanced since 2016. I design, build, test and run complete products: booking software used by a working resort, a school management system, an SEO audit app, a WordPress plugin and Chrome extensions. Rated 5.0 from 29 reviews on Freelancer.com, with 100% of jobs on time.</p>
     </section>
 
     <section class="section">
         <h2 class="section-title">Technical Skills</h2>
         <div class="skills-container">
             <div class="skill-category">
-                <div class="skill-category-title">Frontend Technologies</div>
+                <div class="skill-category-title">Front End</div>
                 <div class="skill-list">
+                    <span class="skill-tag">Next.js</span>
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">TypeScript</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">Tailwind CSS</span>
+                    <span class="skill-tag">Bootstrap</span>
                     <span class="skill-tag">HTML5</span>
                     <span class="skill-tag">CSS3</span>
-                    <span class="skill-tag">SCSS</span>
-                    <span class="skill-tag">Bootstrap</span>
-                    <span class="skill-tag">JavaScript</span>
-                    <span class="skill-tag">TypeScript</span>
-                    <span class="skill-tag">ReactJS</span>
-                    <span class="skill-tag">Next.js</span>
-                    <span class="skill-tag">AngularJS</span>
-                    <span class="skill-tag">Hydrogen</span>
-                    <span class="skill-tag">Velo</span>
+                    <span class="skill-tag">PWAs</span>
                 </div>
             </div>
-            
             <div class="skill-category">
-                <div class="skill-category-title">Backend Technologies</div>
+                <div class="skill-category-title">Back End and Data</div>
                 <div class="skill-list">
                     <span class="skill-tag">Node.js</span>
                     <span class="skill-tag">PHP</span>
-                    <span class="skill-tag">ASP</span>
-                    <span class="skill-tag">JAVA</span>
-                    <span class="skill-tag">React</span>
-                    <span class="skill-tag">Node</span>
-                </div>
-            </div>
-            
-            <div class="skill-category">
-                <div class="skill-category-title">Databases</div>
-                <div class="skill-list">
+                    <span class="skill-tag">CodeIgniter</span>
+                    <span class="skill-tag">REST APIs</span>
+                    <span class="skill-tag">PostgreSQL</span>
                     <span class="skill-tag">MySQL</span>
-                    <span class="skill-tag">MongoDB</span>
-                    <span class="skill-tag">MSSQL</span>
-                    <span class="skill-tag">Mariadb</span>
+                    <span class="skill-tag">Prisma</span>
+                    <span class="skill-tag">Drizzle</span>
                 </div>
             </div>
-            
             <div class="skill-category">
-                <div class="skill-category-title">Frameworks & CMS</div>
+                <div class="skill-category-title">WordPress and Browser</div>
+                <div class="skill-list">
+                    <span class="skill-tag">WordPress Plugins</span>
+                    <span class="skill-tag">WordPress Themes</span>
+                    <span class="skill-tag">WooCommerce</span>
+                    <span class="skill-tag">Chrome Extensions</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <div class="skill-category-title">Quality and Delivery</div>
+                <div class="skill-list">
+                    <span class="skill-tag">Playwright</span>
+                    <span class="skill-tag">Vitest</span>
+                    <span class="skill-tag">Accessibility Testing</span>
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">GitHub</span>
+                    <span class="skill-tag">Vercel</span>
+                    <span class="skill-tag">Neon</span>
+                    <span class="skill-tag">CI/CD</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <div class="skill-category-title">SEO</div>
+                <div class="skill-list">
+                    <span class="skill-tag">Site Audits</span>
+                    <span class="skill-tag">Schema Markup</span>
+                    <span class="skill-tag">Core Web Vitals</span>
+                    <span class="skill-tag">Search Console</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <div class="skill-category-title">Also Worked With</div>
                 <div class="skill-list">
                     <span class="skill-tag">Laravel</span>
-                    <span class="skill-tag">CodeIgniter</span>
-                    <span class="skill-tag">WordPress</span>
+                    <span class="skill-tag">Shopify</span>
                     <span class="skill-tag">Magento</span>
                     <span class="skill-tag">Drupal</span>
                     <span class="skill-tag">Joomla</span>
-                    <span class="skill-tag">Shopify</span>
-                    <span class="skill-tag">WooCommerce</span>
                     <span class="skill-tag">Wix</span>
-                </div>
-            </div>
-            
-            <div class="skill-category">
-                <div class="skill-category-title">Tools & Platforms</div>
-                <div class="skill-list">
-                    <span class="skill-tag">Git</span>
-                    <span class="skill-tag">GitHub</span>
-                    <span class="skill-tag">Gitlab</span>
-                    <span class="skill-tag">Bitbucket</span>
-                    <span class="skill-tag">cpanel</span>
-                    <span class="skill-tag">hpanel</span>
-                    <span class="skill-tag">VPS</span>
+                    <span class="skill-tag">Velo</span>
+                    <span class="skill-tag">Hydrogen</span>
+                    <span class="skill-tag">AngularJS</span>
+                    <span class="skill-tag">SCSS</span>
+                    <span class="skill-tag">ASP</span>
+                    <span class="skill-tag">Java</span>
+                    <span class="skill-tag">MongoDB</span>
+                    <span class="skill-tag">MSSQL</span>
+                    <span class="skill-tag">MariaDB</span>
                     <span class="skill-tag">AWS</span>
                     <span class="skill-tag">GCP</span>
                     <span class="skill-tag">Docker</span>
-                    <span class="skill-tag">npm</span>
                     <span class="skill-tag">Jira</span>
                     <span class="skill-tag">Asana</span>
-                    <span class="skill-tag">Microsoft Project</span>
+                    <span class="skill-tag">cPanel</span>
                 </div>
             </div>
-            
-            <div class="skill-category">
-                <div class="skill-category-title">Methodologies & Specializations</div>
-                <div class="skill-list">
-                    <span class="skill-tag">Agile Methodology</span>
-                    <span class="skill-tag">Scrum</span>
-                    <span class="skill-tag">SEO</span>
-                    <span class="skill-tag">Digital Marketing</span>
-                    <span class="skill-tag">UI/UX Design</span>
-                    <span class="skill-tag">Responsive Design</span>
-                    <span class="skill-tag">REST API</span>
-                    <span class="skill-tag">CI/CD</span>
-                    <span class="skill-tag">Project Management</span>
-                    <span class="skill-tag">Team Leadership</span>
-                    <span class="skill-tag">ChatGPT</span>
-                    <span class="skill-tag">Gemini</span>
-                    <span class="skill-tag">Claude</span>
-                    <span class="skill-tag">Perplexity</span>
-                    <span class="skill-tag">Firebase Studio</span>
-                    <span class="skill-tag">Deepseek</span>
-                    <span class="skill-tag">Meta Ai</span>            
-               </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Products and Recent Work</h2>
+        <div class="projects-grid">
+        <div class="project-card">
+            <div class="project-title">ResortDesk</div>
+            <div class="project-tech">Next.js, React, TypeScript, PostgreSQL, Prisma</div>
+            <div class="job-description">Resort booking software in use at The Frozen Garden Village Resort. Handles quotes, availability, UPI QR payments and GST invoices, with 250 unit and 202 end-to-end tests.</div>
+            <div class="project-url"><a href="https://anupammondal.in/resortdesk/resort-booking-software" target="_blank" rel="noopener noreferrer">anupammondal.in/resortdesk/resort-booking-software</a></div>
+        </div>
+        <div class="project-card">
+            <div class="project-title">SEO Guru</div>
+            <div class="project-tech">Next.js 16, React 19, TypeScript, Playwright</div>
+            <div class="job-description">Website audit app that scores a site on 24 checks and exports PDF reports.</div>
+            <div class="project-url"><a href="https://seo-guru-sandy.vercel.app" target="_blank" rel="noopener noreferrer">seo-guru-sandy.vercel.app</a></div>
+        </div>
+        <div class="project-card">
+            <div class="project-title">School Management System</div>
+            <div class="project-tech">Next.js 15, TypeScript, Prisma, MySQL</div>
+            <div class="job-description">Installable web app for attendance, grades, classes and announcements, with separate logins for admins, teachers, students and parents.</div>
+            <div class="project-url"><a href="https://anupammondal.in/sms/school-management-system" target="_blank" rel="noopener noreferrer">anupammondal.in/sms/school-management-system</a></div>
+        </div>
+        <div class="project-card">
+            <div class="project-title">AVTS Academy LMS</div>
+            <div class="project-tech">Next.js 16, Drizzle, Neon Postgres</div>
+            <div class="job-description">Learning platform for exam coaching. Version 1 is feature-complete on staging.</div>
+        </div>
+        <div class="project-card">
+            <div class="project-title">Smart SEO Booster</div>
+            <div class="project-tech">PHP, WordPress</div>
+            <div class="job-description">WordPress plugin with 14 schema types, XML sitemaps, redirects, and import from Yoast SEO and Rank Math.</div>
+            <div class="project-url"><a href="https://wordpress.org/plugins/smart-seo-booster/" target="_blank" rel="noopener noreferrer">wordpress.org/plugins/smart-seo-booster</a></div>
+        </div>
+        <div class="project-card">
+            <div class="project-title">SEO Checklist and Website Framework Detector</div>
+            <div class="project-tech">JavaScript, Chrome Extensions</div>
+            <div class="job-description">Free Chrome extensions, both rated 5.0 on the Chrome Web Store.</div>
+            <div class="project-url"><a href="https://anupammondal.in/tools" target="_blank" rel="noopener noreferrer">anupammondal.in/tools</a></div>
+        </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Work Experience</h2>
+        <div class="experience-item">
+            <div class="job-header">
+                <div>
+                    <div class="company">Credify, US healthcare software company</div>
+                    <div class="job-title">Senior Software Developer (remote, full-time)</div>
+                </div>
+                <div class="duration">Jun 2026 – Present</div>
+            </div>
+            <div class="job-description">Build features for an electronic health records platform and its related web portals, delivered through reviewed pull requests.</div>
+        </div>
+        <div class="experience-item">
+            <div class="job-header">
+                <div>
+                    <div class="company">KAI Technologies (registered sole proprietorship)</div>
+                    <div class="job-title">Founder and Freelance Developer</div>
+                </div>
+                <div class="duration">2016 – Present</div>
+            </div>
+            <div class="job-description">Deliver websites, web apps, WordPress and SEO work for clients in the US, Australia, Israel, Canada and India. Rated 5.0 from 29 reviews on Freelancer.com, with 100% of jobs on time.</div>
+        </div>
+        <div class="experience-item">
+            <div class="job-header">
+                <div>
+                    <div class="company">Head Heart Hands Learning Foundation, Pune</div>
+                    <div class="job-title">Technical Consultant (remote, freelance)</div>
+                </div>
+                <div class="duration">Oct 2024 – Aug 2025</div>
+            </div>
+            <div class="job-description">Led website development on Wix Studio and Velo, with UX and SEO improvements.</div>
+        </div>
+        <div class="experience-item">
+            <div class="job-header">
+                <div>
+                    <div class="company">Techeva FZCE, Dubai</div>
+                    <div class="job-title">Full-Stack Developer (remote, freelance)</div>
+                </div>
+                <div class="duration">Jan 2025 – May 2025</div>
+            </div>
+        </div>
+        <div class="experience-item">
+            <div class="job-header">
+                <div>
+                    <div class="company">Velocity Media Lab, California</div>
+                    <div class="job-title">Senior Developer (remote, full-time)</div>
+                </div>
+                <div class="duration">Dec 2023 – Apr 2024</div>
+            </div>
+        </div>
+        <div class="experience-item">
+            <div class="job-header">
+                <div>
+                    <div class="company">SolidDot, Tamil Nadu</div>
+                    <div class="job-title">Senior Web Developer (remote, full-time)</div>
+                </div>
+                <div class="duration">Nov 2022 – Jun 2023</div>
+            </div>
+            <div class="job-description">WordPress and plugin development, WooCommerce, Elementor and CI/CD.</div>
+        </div>
+        <div class="experience-item">
+            <div class="job-header">
+                <div>
+                    <div class="company">Krins Life Sciences, Canada</div>
+                    <div class="job-title">Technical Consultant (remote, part-time)</div>
+                </div>
+                <div class="duration">Dec 2020 – Mar 2022</div>
+            </div>
+            <div class="job-description">Led web development, SEO and digital marketing, and managed the team.</div>
+        </div>
+        <div class="experience-item">
+            <div class="job-header">
+                <div>
+                    <div class="company">Tata Interactive Systems</div>
+                    <div class="job-title">System Designer</div>
+                </div>
+                <div class="duration">Apr 2016 – Nov 2016</div>
+            </div>
+        </div>
+        <div class="experience-item">
+            <div class="job-header">
+                <div>
+                    <div class="company">Pyramids Consultancy, Kolkata</div>
+                    <div class="job-title">Tech Lead</div>
+                </div>
+                <div class="duration">May 2015 – Jan 2016</div>
+            </div>
+        </div>
+        <div class="experience-item">
+            <div class="job-header">
+                <div>
+                    <div class="company">Softech, West Bengal</div>
+                    <div class="job-title">Web Developer</div>
+                </div>
+                <div class="duration">Aug 2012 – Apr 2015</div>
+            </div>
+        </div>
+        <div class="experience-item">
+            <div class="job-header">
+                <div>
+                    <div class="company">Srishti and Excel Infocom</div>
+                    <div class="job-title">IT Trainer, Department Head and Coordinator</div>
+                </div>
+                <div class="duration">2006 – 2012</div>
             </div>
         </div>
     </section>
 
     <section class="section">
         <h2 class="section-title">Education</h2>
-        
         <div class="education-item">
             <div class="job-header">
                 <div>
                     <div class="company">IGNOU, Kolkata</div>
                     <div class="job-title">Master of Computer Applications (MCA)</div>
                 </div>
-                <div class="duration">2012 - 2015 (Incomplete)</div>
+                <div class="duration">2012 – 2015 (Incomplete)</div>
             </div>
         </div>
-        
-        <div class="education-item">
-            <div class="job-header">
-                <div>
-                    <div class="company">Sushil Kar College, Champahati</div>
-                    <div class="job-title">Bachelor Degree</div>
-                </div>
-                <div class="duration">2007</div>
-            </div>
-        </div>
-        
         <div class="education-item">
             <div class="job-header">
                 <div>
@@ -540,17 +598,24 @@
                 <div class="duration">2008</div>
             </div>
         </div>
-        
         <div class="education-item">
             <div class="job-header">
                 <div>
-                    <div class="company">IIJT, Jadavpur</div>
-                    <div class="job-title">Bachelor of Computer Applications (BCA)</div>
+                    <div class="company">Susil Kar College, University of Calcutta</div>
+                    <div class="job-title">Bachelor of Arts, Philosophy</div>
                 </div>
                 <div class="duration">2007</div>
             </div>
         </div>
-        
+        <div class="education-item">
+            <div class="job-header">
+                <div>
+                    <div class="company">IIJT, Jadavpur</div>
+                    <div class="job-title">BCA</div>
+                </div>
+                <div class="duration">2007</div>
+            </div>
+        </div>
         <div class="education-item">
             <div class="job-header">
                 <div>
@@ -575,13 +640,13 @@
         <h2 class="section-title">Languages</h2>
         <ul class="languages-list">
             <li>Bengali - Native</li>
-            <li>Hindi - Working Proficiency</li>
-            <li>English - Working Proficiency</li>
+            <li>Hindi - Native or Bilingual</li>
+            <li>English - Fluent</li>
         </ul>
     </section>
 
     <section class="section">
-        <h2 class="section-title">Project Portfolio (24 Projects)</h2>
+        <h2 class="section-title">Client and Portfolio Projects (24)</h2>
         <div class="projects-grid">
             <!-- Project 1 -->
             <div class="project-card">
@@ -617,7 +682,7 @@
             <div class="project-card">
                 <div class="project-title">H3 Learning</div>
                 <div class="project-role">Technical Consultant / Developer</div>
-                <div class="project-status status-ongoing">Ongoing</div>
+                <div class="project-status status-completed">2024-2025</div>
                 <div class="project-tech">Wix, Wix Studio, Velo, JavaScript, SEO</div>
                 <div class="job-description">Product development maintains and management with R&D about scope of tech stack, Team management.</div>
                 <div class="project-url"><a href="https://www.h3learning.com" target="_blank" rel="noopener noreferrer">www.h3learning.com</a></div>
@@ -677,7 +742,7 @@
             <div class="project-card">
                 <div class="project-title">Krins Life Sciences</div>
                 <div class="project-role">Tech Lead / Consultant</div>
-                <div class="project-status status-completed">2019-2022</div>
+                <div class="project-status status-completed">2020-2022</div>
                 <div class="project-tech">WordPress, SEO, Digital Marketing, Team Management</div>
                 <div class="job-description">Brand management, Growth, SEO, Development including 360 degree for Canadian Client with team management.</div>
                 <div class="project-url"><a href="https://krinslifescienceslab.ca" target="_blank" rel="noopener noreferrer">krinslifescienceslab.ca</a></div>
