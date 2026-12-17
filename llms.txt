@@ -6,6 +6,9 @@
 - [ResortDesk: resort and homestay booking software for India](https://anupammondal.in/resortdesk/resort-booking-software): online booking and quotes, UPI QR payments, GST booking vouchers and tax invoices, multi-night stays, veg or non-veg meals by night, items by day, a Today screen and a kitchen day sheet. Plans from ₹2,499/month + GST. Live at The Frozen Garden Village Resort (book.thefrozengarden.in).
 - [Cloud School Management System](https://anupammondal.in/sms/school-management-system): school ERP for attendance, fees, exams and parent communication.
 - [Smart SEO Booster](https://anupammondal.in/wordpress-plugin/smart-seo-booster): WordPress plugin for SEO audits and schema checks.
+- [SEO Guru](https://anupammondal.in/apps/seo-guru): 24-point SEO audit, ranked fixes with code, Core Web Vitals, broken links and branded PDF reports. Free, no account needed.
+- [Fitly](https://anupammondal.in/apps/fitly): Family health app for India: daily habits, 16 calculators and calories for 184+ Indian foods. Works offline.
+- [ZodiacSign](https://anupammondal.in/apps/zodiacsign): Horoscopes, Panchang, Kundli and compatibility in English, Hindi and Bengali.
 
 ## Services
 - [Web design](https://anupammondal.in/services/web-design)
