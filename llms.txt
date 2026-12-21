@@ -6,15 +6,23 @@
 - [ResortDesk: resort and homestay booking software for India](https://anupammondal.in/resortdesk/resort-booking-software): online booking and quotes, UPI QR payments, GST booking vouchers and tax invoices, multi-night stays, veg or non-veg meals by night, items by day, a Today screen and a kitchen day sheet. Plans from ₹2,499/month + GST. Live at The Frozen Garden Village Resort (book.thefrozengarden.in).
 - [Cloud School Management System](https://anupammondal.in/sms/school-management-system): school ERP for attendance, fees, exams and parent communication.
 - [Smart SEO Booster](https://anupammondal.in/wordpress-plugin/smart-seo-booster): WordPress plugin for SEO audits and schema checks.
-- [SEO Guru](https://anupammondal.in/apps/seo-guru): 24-point SEO audit, ranked fixes with code, Core Web Vitals, broken links and branded PDF reports. Free, no account needed.
-- [Fitly](https://anupammondal.in/apps/fitly): Family health app for India: daily habits, 16 calculators and calories for 184+ Indian foods. Works offline.
-- [ZodiacSign](https://anupammondal.in/apps/zodiacsign): Horoscopes, Panchang, Kundli and compatibility in English, Hindi and Bengali.
+- [SEO Guru](https://anupammondal.in/apps/seo-guru): 26-point SEO audit, ranked fixes with code, Core Web Vitals, broken links and branded PDF reports. Free, no account needed. Live at https://seoguru.anupammondal.in
+- [Fitly](https://anupammondal.in/apps/fitly): Family health app for India: daily habits, 16 calculators and calories for 184+ Indian foods. Works offline. Live at https://fitly.anupammondal.in
+- [ZodiacSign](https://anupammondal.in/apps/zodiacsign): Horoscopes, Panchang, Kundli and compatibility in English, Hindi and Bengali. Live at https://zodiac.anupammondal.in
 
 ## Services
 - [Web design](https://anupammondal.in/services/web-design)
 - [Web development](https://anupammondal.in/services/web-development)
 - [Website SEO](https://anupammondal.in/services/website-seo)
 - [Digital marketing](https://anupammondal.in/services/digital-marketing)
+
+## Guides
+- [SEO Audit Checklist 2026: 26 Checks I Run on Every Page](https://anupammondal.in/blog/seo-audit-checklist-2026): A useful page audit covers nine areas: on-page tags, content, images, links, technical setup, structured data, social tags, accessibility and AI search. Fix anything that blocks indexing first, then titles and content, then the rest.
+- [PWA vs Native App for Indian Businesses: What I Learned](https://anupammondal.in/blog/pwa-vs-native-app-india): Choose a progressive web app (PWA) if your customers mainly need to read, book, log or order, and you want one codebase that works from a link. Choose a native app if you depend on deep phone features, heavy graphics or being found in the app stores.
+- [How to Build a Website in Hindi, Bengali and English](https://anupammondal.in/blog/multilingual-website-hindi-bengali-english): Give every language its own URL, link the versions with hreflang tags, translate the whole page including titles and buttons, and format dates and numbers for each language. Don't rely on an automatic translate button if you want to be found in Hindi or Bengali searches.
+- [Resort Booking Software in India: 12-Point Buying Checklist](https://anupammondal.in/blog/resort-booking-software-india-checklist): Test any booking software with one real booking from your own register: a group with mixed meals, a UPI advance and a change of dates. If it produces the right GST invoice and the kitchen knows what to cook, it fits an Indian resort.
+- [Next.js vs WordPress for Business: Which Should You Choose?](https://anupammondal.in/blog/nextjs-vs-wordpress-for-business): Choose WordPress if your site is mostly pages and posts that your own team will edit. Choose Next.js if you are building something people log in to and use, such as a booking system, portal or dashboard. Both can rank well on Google.
+- [How to Hire a Freelance Full-Stack Developer in India](https://anupammondal.in/blog/hire-freelance-full-stack-developer-india): Ask to use something the developer built that is live today, ask who will own the code and accounts, and start with a small paid piece of work. Those three steps remove most of the risk.
 
 ## About and contact
 - [About](https://anupammondal.in/about-us)

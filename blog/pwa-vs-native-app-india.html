@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PWA vs Native App for Indian Businesses: What I Learned</title>
+  <meta name="description" content="Should your business build a PWA or a native app? Lessons from building Fitly, an offline-first family health app for Indian phones, with a simple way to decide." />
+  <meta name="author" content="Anupam Mondal" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://anupammondal.in/blog/pwa-vs-native-app-india" />
+  <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="PWA vs Native App for Indian Businesses: What I Learned" />
+  <meta property="og:description" content="Should your business build a PWA or a native app? Lessons from building Fitly, an offline-first family health app for Indian phones, with a simple way to decide." />
+  <meta property="og:url" content="https://anupammondal.in/blog/pwa-vs-native-app-india" />
+  <meta property="og:image" content="https://anupammondal.in/image/portfolio/fitly-family-health-app.webp" />
+  <meta property="og:image:width" content="740" />
+  <meta property="og:image:height" content="400" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@anupammo" />
+  <meta property="article:published_time" content="2026-12-21T10:00:00+05:30" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VYYY10HF4L"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-VYYY10HF4L');
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://anupammondal.in/blog/pwa-vs-native-app-india#article",
+      "headline": "PWA vs Native App for Indian Businesses: What I Learned",
+      "description": "Should your business build a PWA or a native app? Lessons from building Fitly, an offline-first family health app for Indian phones, with a simple way to decide.",
+      "image": "https://anupammondal.in/image/portfolio/fitly-family-health-app.webp",
+      "author": {
+        "@type": "Person",
+        "name": "Anupam Mondal",
+        "url": "https://anupammondal.in/about-us",
+        "jobTitle": "Full-stack developer and SEO specialist"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Anupam Mondal",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://anupammondal.in/image/common/anupam-mondal-logo.png"
+        }
+      },
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "inLanguage": "en-IN",
+      "mainEntityOfPage": "https://anupammondal.in/blog/pwa-vs-native-app-india"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://anupammondal.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://anupammondal.in/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "PWA vs Native App",
+          "item": "https://anupammondal.in/blog/pwa-vs-native-app-india"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <style>
+    :root { --primary: #6441a5; --primary-dark: #4e3280; --dark: #1a1a2e; }
+    body { font-family: 'Segoe UI', system-ui, sans-serif; color: var(--dark); line-height: 1.7; }
+    .page-hero { background: linear-gradient(135deg, var(--primary-dark), var(--primary)); color: #fff; padding: 54px 0; }
+    .btn-primary { background: var(--primary); border-color: var(--primary); }
+    .btn-primary:hover { background: var(--primary-dark); border-color: var(--primary-dark); }
+    .text-primary { color: var(--primary) !important; }
+    article { max-width: 760px; margin: 0 auto; }
+    .answer-box, .takeaways { overflow-wrap: anywhere; }
+    article figure img { width: 100%; height: auto; border-radius: 12px; border: 1px solid #e7e2f5; }
+    article a, .cta-aside a:not(.btn) { color: var(--primary); }
+    article h2 { margin-top: 2.2rem; font-weight: 700; }
+    article h3 { margin-top: 1.6rem; font-weight: 600; font-size: 1.15rem; }
+    .answer-box { background: #f5f2fb; border-left: 4px solid var(--primary); border-radius: 8px; padding: 18px 22px; font-size: 1.05rem; }
+    .takeaways { background: #fbfaff; border: 1px solid #e7e2f5; border-radius: 12px; padding: 20px 24px; }
+    table { width: 100%; }
+    .table thead th { background: #f0ebfa; }
+    .cta-aside { max-width: 760px; margin: 44px auto; padding: 28px 30px; border: 1px solid #e7e2f5; border-radius: 14px; background: #faf9fe; }
+  </style>
+<style>.breadcrumb{--bs-breadcrumb-divider-color:rgba(255,255,255,.7)}</style>
+</head>
+
+<body>
+  <header class="border-bottom">
+    <div class="container d-flex align-items-center justify-content-between py-3">
+      <a href="../" class="fw-bold fs-5 text-decoration-none text-dark">Anupam Mondal</a>
+      <a href="../start-a-project?service=web-development" class="btn btn-primary btn-sm" data-cta="start_project">Start a Project</a>
+    </div>
+  </header>
+
+  <main>
+  <section class="page-hero">
+    <div class="container" style="max-width: 820px;">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb small">
+          <li class="breadcrumb-item"><a href="../" class="text-white">Home</a></li>
+          <li class="breadcrumb-item"><a href="./" class="text-white">Blog</a></li>
+          <li class="breadcrumb-item active text-white" aria-current="page">PWA vs Native App</li>
+        </ol>
+      </nav>
+      <h1 class="fw-bold">PWA vs Native App for Indian Businesses: What I Learned</h1>
+      <p class="mb-0">By <a href="../about-us" class="text-white">Anupam Mondal</a> · 21 December 2026 · 2 min read</p>
+    </div>
+  </section>
+
+  <section class="py-5">
+    <div class="container">
+      <article>
+        <div class="answer-box mb-4"><strong>Short answer:</strong> Choose a progressive web app (PWA) if your customers mainly need to read, book, log or order, and you want one codebase that works from a link. Choose a native app if you depend on deep phone features, heavy graphics or being found in the app stores.</div>
+        <figure class="mb-4"><img src="../image/portfolio/fitly-family-health-app.webp" width="740" height="400" alt="Fitly family health app home page" /></figure>
+<p>I built <a href="../apps/fitly">Fitly</a>, a free health app for Indian families, as a PWA. It has daily checklists for up to 8 people, 16 health calculators and calories for 184 Indian foods. This is what that taught me about when a PWA is the right choice.</p>
+<h2>What is a PWA?</h2>
+<p>A PWA is a website that behaves like an app. People open it from a link, and can add it to the home screen. After that it opens full screen, can work without a connection and can send notifications.</p>
+<h2>Why I chose a PWA for Fitly</h2>
+<ul>
+<li><strong>It opens from a WhatsApp link.</strong> Families share things on WhatsApp. A link that opens straight into the app beats asking a grandparent to find and install something.</li>
+<li><strong>Every food and calculator is a page Google can index.</strong> Content inside a native app isn't found that way.</li>
+<li><strong>One codebase covers Android, iPhone and desktop.</strong></li>
+<li><strong>It works before sign-up.</strong> Data stays on the phone until the person chooses to back it up.</li>
+</ul>
+<h2>What was harder than expected</h2>
+<h3>Installing isn't obvious</h3>
+<p>Browsers handle installation differently, and some don't offer it at all. Fitly needed step-by-step install help for each browser. Plan for that work.</p>
+<h3>Offline means handling conflicts</h3>
+<p>Showing a saved page offline is the easy part. When two parents tick off tasks on two phones without a connection, both sets of changes have to survive. I had to write rules for merging each kind of data and test them. If your app lets several people edit the same record, budget time for this.</p>
+<h3>Updates need a plan</h3>
+<p>An offline app keeps a saved copy of itself, so people can be left on an old version. Fitly shows a "new version is ready" banner to fix that.</p>
+<h3>Notifications have limits</h3>
+<p>Web notifications work even when the app is closed, but on an iPhone people must add the app to the home screen first. If reminders are the core of your product, test this early on real phones.</p>
+<h2>PWA or native: a quick comparison</h2>
+<div class="table-responsive"><table class="table table-bordered align-middle">
+<thead><tr><th>You need</th><th>Better fit</th></tr></thead><tbody>
+<tr><td>Bookings, orders, forms, dashboards, content</td><td>PWA</td></tr>
+<tr><td>To be found through Google</td><td>PWA</td></tr>
+<tr><td>One small budget for all phones</td><td>PWA</td></tr>
+<tr><td>Constant background activity, Bluetooth or advanced sensors</td><td>Native</td></tr>
+<tr><td>3D games or heavy graphics</td><td>Native</td></tr>
+<tr><td>App store search as your main channel</td><td>Native</td></tr>
+</tbody></table></div>
+<h2>You don't have to choose forever</h2>
+<p>A PWA can be wrapped in a small Android app later. Fitly has one, which adds access to the phone's step count. Starting on the web lets you learn what people use before you pay for more.</p>
+<h2>Three questions to ask before you decide</h2>
+<ol>
+<li>What is the one thing people will do most often, and does it need special phone hardware?</li>
+<li>Where will new users come from: Google and WhatsApp, or the app stores?</li>
+<li>What must still work with no signal?</li>
+</ol>
+        <p class="mt-5 text-secondary">Anupam Mondal is a full-stack developer and SEO specialist in Kolkata, working in IT since 2006 and freelancing since 2016. <a href="../about-us">More about Anupam</a></p>
+      </article>
+
+      <aside class="cta-aside">
+        <h2 class="h4">Planning an app for your business?</h2>
+        <p>I design and build web apps that install on a phone and work offline.</p>
+        <a href="../start-a-project?service=web-development" class="btn btn-primary me-2 mb-2" data-cta="start_project">Start a project</a>
+        <a href="https://fitly.anupammondal.in" target="_blank" rel="noopener" class="btn btn-outline-secondary mb-2" data-cta="open_app">Open Fitly</a>
+        <p class="small mt-3 mb-0">Related:
+          <a href="../services/web-development">Web development service</a> ·
+          <a href="./how-much-does-a-website-cost-in-india">Website cost in India</a> ·
+          <a href="./optimize-website-for-mobile">Optimise a site for mobile</a>
+        </p>
+      </aside>
+    </div>
+  </section>
+  </main>
+
+  <footer class="border-top py-4">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <small class="text-secondary">&copy; <span id="yr">2026</span> Anupam Mondal · Udyam/MSME Registered · Kolkata, India</small>
+      <small><a href="../">Home</a> · <a href="./">Blog</a> · <a href="../contact">Contact</a></small>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    document.addEventListener('click', function (e) {
+      var el = e.target.closest('a[data-cta]');
+      if (el && typeof gtag === 'function') gtag('event', el.dataset.cta, { location: '/blog/pwa-vs-native-app-india' });
+    }, true);
+  </script>
+  <script src="../js-tools/lead-engine.js"></script>
+</body>
+
+</html>

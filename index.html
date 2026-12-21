@@ -1308,6 +1308,15 @@
                   </li>
                 </ul>
               </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Apps</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="./apps/seo-guru">SEO Guru: free SEO audit</a></li>
+                  <li><a class="dropdown-item" href="./apps/fitly">Fitly: family health app</a></li>
+                  <li><a class="dropdown-item" href="./apps/zodiacsign">ZodiacSign: horoscope &amp; Panchang</a></li>
+                  <li><a class="dropdown-item" href="./tools">All free tools</a></li>
+                </ul>
+              </li>
               <li class="nav-item">
                 <a class="nav-link active" href="./contact">Contact</a>
               </li>
@@ -1519,7 +1528,7 @@
   <!-- ===== SMS Edras ===== -->
   <section class="sms-hero">
     <div class="container position-relative" style="z-index:1">
-      <div class="row align-items-center g-5">
+      <div class="row align-items-center gx-lg-5 gy-5">
         <div class="col-lg-7">
           <span class="badge rounded-pill text-bg-primary"><i class="bi bi-cloud-fill"></i> Cloud-Based School
             ERP</span>
@@ -1542,6 +1551,57 @@
             <div class="card-body">
               <div class="ratio ratio-16x9">
                 <img src="image/portfolio/school-management-system-dashboard.webp" width="740" height="400" alt="School Management System admin dashboard" style="object-fit:cover;object-position:top;border-radius:12px;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Own apps -->
+  <section class="py-5" id="apps">
+    <div class="container">
+      <div class="section-title">
+        <h2>Apps I <span class="text-primary">Built and Run</span></h2>
+        <p>Free to use, no account needed. The same work I do for clients, live for you to try.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="card shadow border-0 h-100">
+            <a href="./apps/seo-guru"><img src="image/portfolio/seo-guru-website-audit-app.webp" class="card-img-top" width="740" height="400" style="height:auto" loading="lazy" alt="SEO Guru website audit report with score and fixes"></a>
+            <div class="card-body d-flex flex-column">
+              <h3 class="h4 mb-2"><a href="./apps/seo-guru" class="text-reset text-decoration-none">SEO Guru</a></h3>
+              <p class="mb-4">Check any page against 26 SEO points and get the fixes ranked, with code to copy and a PDF report.</p>
+              <div class="d-flex gap-3 flex-wrap mt-auto">
+                <a class="btn-cta btn-cta-primary" href="https://seoguru.anupammondal.in" target="_blank" rel="noopener" data-cta="open_app">Run a free audit</a>
+                <a class="btn-cta btn-cta-ghost" href="./apps/seo-guru">About SEO Guru</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="card shadow border-0 h-100">
+            <a href="./apps/fitly"><img src="image/portfolio/fitly-family-health-app.webp" class="card-img-top" width="740" height="400" style="height:auto" loading="lazy" alt="Fitly family health app home page"></a>
+            <div class="card-body d-flex flex-column">
+              <h3 class="h4 mb-2"><a href="./apps/fitly" class="text-reset text-decoration-none">Fitly</a></h3>
+              <p class="mb-4">Daily habits for up to 8 family members, 16 health calculators and calories for 184 Indian foods.</p>
+              <div class="d-flex gap-3 flex-wrap mt-auto">
+                <a class="btn-cta btn-cta-primary" href="https://fitly.anupammondal.in" target="_blank" rel="noopener" data-cta="open_app">Open Fitly</a>
+                <a class="btn-cta btn-cta-ghost" href="./apps/fitly">About Fitly</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="card shadow border-0 h-100">
+            <a href="./apps/zodiacsign"><img src="image/portfolio/zodiacsign-horoscope-app.webp" class="card-img-top" width="740" height="400" style="height:auto" loading="lazy" alt="ZodiacSign astrology app showing the Leo sign page"></a>
+            <div class="card-body d-flex flex-column">
+              <h3 class="h4 mb-2"><a href="./apps/zodiacsign" class="text-reset text-decoration-none">ZodiacSign</a></h3>
+              <p class="mb-4">Horoscope, Panchang, Kundli and compatibility in English, Hindi and Bengali.</p>
+              <div class="d-flex gap-3 flex-wrap mt-auto">
+                <a class="btn-cta btn-cta-primary" href="https://zodiac.anupammondal.in" target="_blank" rel="noopener" data-cta="open_app">Open ZodiacSign</a>
+                <a class="btn-cta btn-cta-ghost" href="./apps/zodiacsign">About ZodiacSign</a>
               </div>
             </div>
           </div>
@@ -2160,6 +2220,8 @@
           track('whatsapp_click', { location: window.location.pathname });
         } else if (cta === 'book_call' || href.indexOf('book-a-call') > -1) {
           track('book_call', { location: window.location.pathname });
+        } else if (cta === 'open_app') {
+          track('open_app', { app_url: href, location: window.location.pathname });
         } else if (cta === 'start_project') {
           track('start_project', { location: window.location.pathname });
         } else if (cta === 'call' || href.indexOf('tel:') === 0) {
