@@ -1351,7 +1351,7 @@
           </p>
           <div class="hero-btns">
             <a href="./book-a-call" class="btn btn-primary" data-cta="book_call">Book a Free 15-min Call</a>
-            <a href="#" class="btn btn-outline open-whatsapp-cta" data-service="Free Quote" data-cta="whatsapp">Get a Free Quote</a>
+            <a href="./start-a-project" class="btn btn-outline" data-cta="start_project">Get a Free Quote</a>
           </div>
           <!-- Trust bar -->
           <ul class="trust-bar" aria-label="Credentials and trust signals">
@@ -1790,7 +1790,7 @@
         Let's discuss how I can help you achieve your digital goals with a
         custom solution tailored to your business needs.
       </p>
-      <a href="./contact" class="btn">Get Started Today</a>
+      <a href="./start-a-project" class="btn" data-cta="start_project">Start Your Project</a>
     </div>
   </section>
 
@@ -1858,6 +1858,7 @@
           <h3>Quick Links</h3>
           <ul class="footer-links">
             <li><a href="./">Home</a></li>
+            <li><a href="./start-a-project">Start a Project</a></li>
             <li><a href="./book-a-call">Book a Free Call</a></li>
             <li><a href="./free-seo-audit">Free SEO Audit</a></li>
             <li><a href="./case-studies">Case Studies</a></li>
@@ -2159,6 +2160,8 @@
           track('whatsapp_click', { location: window.location.pathname });
         } else if (cta === 'book_call' || href.indexOf('book-a-call') > -1) {
           track('book_call', { location: window.location.pathname });
+        } else if (cta === 'start_project') {
+          track('start_project', { location: window.location.pathname });
         } else if (cta === 'call' || href.indexOf('tel:') === 0) {
           track('phone_click', { location: window.location.pathname });
         }
@@ -2212,6 +2215,7 @@
       y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
     })(window, document, "clarity", "script");
   </script>
+  <script src="./js-tools/lead-engine.js"></script>
 </body>
 
 </html>
