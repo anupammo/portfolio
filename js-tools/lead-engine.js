@@ -7,7 +7,7 @@
  */
 (function () {
   var CONFIG = {
-    web3formsKey: '',
+    web3formsKey: '08b01a8a-c1e6-4b9f-ab5b-ad728e53c8c9',
     calLink: ''
   };
 
