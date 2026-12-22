@@ -89,7 +89,7 @@
       },
       "url": "https://anupammondal.in/services/digital-marketing",
       "telephone": "+91-9474460058",
-      "priceRange": "$$",
+      "priceRange": "₹5,000 - ₹1,50,000+",
       "serviceType": [
         "SEO Optimization",
         "PPC Advertising",
@@ -1162,6 +1162,7 @@
     .btn-cta-ghost:hover { background:rgba(100,65,165,.06); border-color:rgba(100,65,165,.6); transform:translateY(-1px); }
     .btn-cta .icon-chrome { height:20px; width:20px; }
   </style>
+  <link rel="stylesheet" href="../css/pricing.css">
 </head>
 
 <body>
@@ -1453,104 +1454,172 @@
     </div>
   </section>
 
-  <!-- Pricing Section -->
-  <section id="pricing" class="py-5 bg-light">
+  <!-- Pricing: same section on every page. Change a price on all of them together. -->
+  <section class="pc" id="pricing" aria-labelledby="pc-title">
     <div class="container">
-      <div class="row mb-5">
-        <div class="col-12 text-center">
-          <h2 class="section-title">Flexible Pricing Plans</h2>
-          <p class="lead">Choose the package that best fits your business needs</p>
+      <div class="pc-head">
+        <h2 id="pc-title">Services and Prices</h2>
+        <p>Starting prices in rupees. You get a fixed quote before any work begins.</p>
+      </div>
+      <div class="pc-tabs" role="tablist" aria-label="Choose a service">
+        <button class="pc-tab" id="pc-tab-web" type="button" role="tab" data-bs-toggle="pill" data-bs-target="#pc-web" aria-controls="pc-web" aria-selected="false" tabindex="-1">Websites</button>
+        <button class="pc-tab" id="pc-tab-seo" type="button" role="tab" data-bs-toggle="pill" data-bs-target="#pc-seo" aria-controls="pc-seo" aria-selected="false" tabindex="-1">SEO</button>
+        <button class="pc-tab active" id="pc-tab-dm" type="button" role="tab" data-bs-toggle="pill" data-bs-target="#pc-dm" aria-controls="pc-dm" aria-selected="true">Digital Marketing</button>
+      </div>
+      <div class="tab-content">
+        <div class="tab-pane fade" id="pc-web" role="tabpanel" aria-labelledby="pc-tab-web">
+          <div class="row g-4">
+            <div class="col-lg-4">
+              <div class="pc-card">
+                <h3>Starter</h3>
+                <p class="pc-for">Small businesses</p>
+                <p class="pc-price"><small>from</small> ₹25,000<small></small></p>
+                <ul>
+                  <li>5 custom pages</li>
+                  <li>Responsive design</li>
+                  <li>Basic SEO setup</li>
+                  <li>Contact form</li>
+                </ul>
+                <a class="pc-btn" href="../start-a-project?service=web-design" aria-label="Start with Websites Starter">Start a Project</a>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="pc-card">
+                <h3>Business</h3>
+                <p class="pc-for">Growing businesses</p>
+                <p class="pc-price"><small>from</small> ₹50,000<small></small></p>
+                <ul>
+                  <li>10 custom pages</li>
+                  <li>Responsive design</li>
+                  <li>Advanced SEO setup</li>
+                  <li>Contact form</li>
+                  <li>Basic e-commerce</li>
+                </ul>
+                <a class="pc-btn" href="../start-a-project?service=web-design" aria-label="Start with Websites Business">Start a Project</a>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="pc-card">
+                <h3>Premium</h3>
+                <p class="pc-for">Established businesses</p>
+                <p class="pc-price"><small>from</small> ₹90,000<small></small></p>
+                <ul>
+                  <li>Unlimited pages</li>
+                  <li>Full SEO optimisation</li>
+                  <li>Advanced forms</li>
+                  <li>Full e-commerce</li>
+                  <li>Custom CMS</li>
+                </ul>
+                <a class="pc-btn" href="../start-a-project?service=web-design" aria-label="Start with Websites Premium">Start a Project</a>
+              </div>
+            </div>
+          </div>
+          <p class="pc-note">One-time price per project. Custom web apps and portals start from ₹1,50,000.</p>
+        </div>
+        <div class="tab-pane fade" id="pc-seo" role="tabpanel" aria-labelledby="pc-tab-seo">
+          <div class="row g-4">
+            <div class="col-lg-4">
+              <div class="pc-card">
+                <h3>Starter</h3>
+                <p class="pc-for">Starting out with SEO</p>
+                <p class="pc-price"><small>from</small> ₹25,000<small>/month</small></p>
+                <ul>
+                  <li>Keyword research</li>
+                  <li>On-page optimisation</li>
+                  <li>Technical SEO audit</li>
+                  <li>Monthly report</li>
+                </ul>
+                <a class="pc-btn" href="../start-a-project?service=seo" aria-label="Start with SEO Starter">Start a Project</a>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="pc-card">
+                <h3>Growth</h3>
+                <p class="pc-for">Ready to grow faster</p>
+                <p class="pc-price"><small>from</small> ₹40,000<small>/month</small></p>
+                <ul>
+                  <li>Everything in Starter</li>
+                  <li>Content strategy and creation</li>
+                  <li>Link building campaign</li>
+                  <li>Local SEO</li>
+                  <li>Report every two weeks</li>
+                </ul>
+                <a class="pc-btn" href="../start-a-project?service=seo" aria-label="Start with SEO Growth">Start a Project</a>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="pc-card">
+                <h3>Enterprise</h3>
+                <p class="pc-for">Established businesses</p>
+                <p class="pc-price"><small>from</small> ₹65,000<small>/month</small></p>
+                <ul>
+                  <li>Everything in Growth</li>
+                  <li>E-commerce SEO</li>
+                  <li>International SEO</li>
+                  <li>Competitor analysis</li>
+                  <li>Weekly strategy calls</li>
+                </ul>
+                <a class="pc-btn" href="../start-a-project?service=seo" aria-label="Start with SEO Enterprise">Start a Project</a>
+              </div>
+            </div>
+          </div>
+          <p class="pc-note">Prefer a one-time job? SEO audit from ₹5,000. Local SEO sprint from ₹12,000.</p>
+        </div>
+        <div class="tab-pane fade show active" id="pc-dm" role="tabpanel" aria-labelledby="pc-tab-dm">
+          <div class="row g-4">
+            <div class="col-lg-4">
+              <div class="pc-card">
+                <h3>Starter</h3>
+                <p class="pc-for">Small businesses</p>
+                <p class="pc-price"><small>from</small> ₹20,000<small>/month</small></p>
+                <ul>
+                  <li>SEO audit and strategy</li>
+                  <li>5 keywords</li>
+                  <li>2 social media platforms</li>
+                  <li>4 blog posts a month</li>
+                </ul>
+                <a class="pc-btn" href="../start-a-project?service=digital-marketing" aria-label="Start with Digital Marketing Starter">Start a Project</a>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="pc-card">
+                <h3>Growth</h3>
+                <p class="pc-for">Growing businesses</p>
+                <p class="pc-price"><small>from</small> ₹40,000<small>/month</small></p>
+                <ul>
+                  <li>Full SEO strategy</li>
+                  <li>15 keywords</li>
+                  <li>4 social media platforms</li>
+                  <li>8 blog posts a month</li>
+                  <li>PPC campaign management</li>
+                </ul>
+                <a class="pc-btn" href="../start-a-project?service=digital-marketing" aria-label="Start with Digital Marketing Growth">Start a Project</a>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="pc-card">
+                <h3>Enterprise</h3>
+                <p class="pc-for">Established businesses</p>
+                <p class="pc-price"><small>from</small> ₹65,000<small>/month</small></p>
+                <ul>
+                  <li>Full SEO optimisation</li>
+                  <li>30+ keywords</li>
+                  <li>All social media platforms</li>
+                  <li>12 blog posts a month</li>
+                  <li>Advanced PPC campaigns</li>
+                  <li>Email marketing automation</li>
+                </ul>
+                <a class="pc-btn" href="../start-a-project?service=digital-marketing" aria-label="Start with Digital Marketing Enterprise">Start a Project</a>
+              </div>
+            </div>
+          </div>
+          <p class="pc-note">Monthly plans.</p>
         </div>
       </div>
-
-      <div class="row g-4">
-        <!-- Plan 1 -->
-        <div class="col-md-4">
-          <div class="pricing-card">
-            <div class="card-header">
-              <h3 class="card-title">Starter</h3>
-              <p class="card-text">Ideal for small businesses</p>
-            </div>
-            <div class="card-body text-center p-4">
-              <div class="price">₹20,000<span class="fs-6">/month</span></div>
-              <ul class="list-group list-group-flush text-start">
-                <li class="list-group-item bg-transparent px-0"><i class="bi bi-check-lg text-success me-2"></i> SEO
-                  Audit & Strategy</li>
-                <li class="list-group-item bg-transparent px-0"><i class="bi bi-check-lg text-success me-2"></i> 5
-                  Keyword Optimization</li>
-                <li class="list-group-item bg-transparent px-0"><i class="bi bi-check-lg text-success me-2"></i> Social
-                  Media Management (2 platforms)</li>
-                <li class="list-group-item bg-transparent px-0"><i class="bi bi-check-lg text-success me-2"></i> 4 Blog
-                  Posts/Month</li>
-                <li class="list-group-item bg-transparent px-0"><i class="bi bi-x-lg text-danger me-2"></i> PPC Campaign
-                  Management</li>
-                <li class="list-group-item bg-transparent px-0"><i class="bi bi-x-lg text-danger me-2"></i> Email
-                  Marketing</li>
-              </ul>
-              <a href="#" class="btn btn-primary mt-4 open-whatsapp-cta" data-service="Digital Marketing"
-                data-bs-toggle="modal" data-bs-target="#whatsappCtaModal">Get Started</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Plan 2 -->
-        <div class="col-md-4">
-          <div class="pricing-card">
-            <div class="card-header">
-              <h3 class="card-title">Growth</h3>
-              <p class="card-text">Perfect for growing businesses</p>
-            </div>
-            <div class="card-body text-center p-4">
-              <div class="price">₹40,000<span class="fs-6">/month</span></div>
-              <ul class="list-group list-group-flush text-start">
-                <li class="list-group-item bg-transparent px-0"><i class="bi bi-check-lg text-success me-2"></i>
-                  Comprehensive SEO Strategy</li>
-                <li class="list-group-item bg-transparent px-0"><i class="bi bi-check-lg text-success me-2"></i> 15
-                  Keyword Optimization</li>
-                <li class="list-group-item bg-transparent px-0"><i class="bi bi-check-lg text-success me-2"></i> Social
-                  Media Management (4 platforms)</li>
-                <li class="list-group-item bg-transparent px-0"><i class="bi bi-check-lg text-success me-2"></i> 8 Blog
-                  Posts/Month</li>
-                <li class="list-group-item bg-transparent px-0"><i class="bi bi-check-lg text-success me-2"></i> PPC
-                  Campaign Management</li>
-                <li class="list-group-item bg-transparent px-0"><i class="bi bi-x-lg text-danger me-2"></i> Email
-                  Marketing</li>
-              </ul>
-              <a href="#" class="btn btn-primary mt-4 open-whatsapp-cta" data-service="Digital Marketing"
-                data-bs-toggle="modal" data-bs-target="#whatsappCtaModal">Get Started</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Plan 3 -->
-        <div class="col-md-4">
-          <div class="pricing-card">
-            <div class="card-header">
-              <h3 class="card-title">Enterprise</h3>
-              <p class="card-text">For established businesses</p>
-            </div>
-            <div class="card-body text-center p-4">
-              <div class="price">₹65,000<span class="fs-6">/month</span></div>
-              <ul class="list-group list-group-flush text-start">
-                <li class="list-group-item bg-transparent px-0"><i class="bi bi-check-lg text-success me-2"></i> Full
-                  SEO Optimization</li>
-                <li class="list-group-item bg-transparent px-0"><i class="bi bi-check-lg text-success me-2"></i> 30+
-                  Keyword Optimization</li>
-                <li class="list-group-item bg-transparent px-0"><i class="bi bi-check-lg text-success me-2"></i> Social
-                  Media Management (All)</li>
-                <li class="list-group-item bg-transparent px-0"><i class="bi bi-check-lg text-success me-2"></i> 12 Blog
-                  Posts/Month</li>
-                <li class="list-group-item bg-transparent px-0"><i class="bi bi-check-lg text-success me-2"></i>
-                  Advanced PPC Campaigns</li>
-                <li class="list-group-item bg-transparent px-0"><i class="bi bi-check-lg text-success me-2"></i> Email
-                  Marketing Automation</li>
-              </ul>
-              <a href="#" class="btn btn-primary mt-4 open-whatsapp-cta" data-service="Digital Marketing"
-                data-bs-toggle="modal" data-bs-target="#whatsappCtaModal">Get Started</a>
-            </div>
-          </div>
-        </div>
-      </div>
+      <ul class="pc-trust">
+        <li><i class="bi bi-globe2" aria-hidden="true"></i>Clients in 5 countries: India, US, Canada, Australia and Israel</li>
+        <li><i class="bi bi-star-fill" aria-hidden="true"></i>5.0 from 29 Freelancer.com reviews</li>
+      </ul>
     </div>
   </section>
 

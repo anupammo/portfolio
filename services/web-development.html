@@ -86,7 +86,7 @@
       "url": "https://anupammondal.in/services/web-development",
       "telephone": "+91-9474460058",
       "email": "a09051985@gmail.com",
-      "priceRange": "₹5,000 - ₹100,000+",
+      "priceRange": "₹5,000 - ₹1,50,000+",
       "serviceType": [
         "Web Development",
         "Full-Stack Development",
@@ -1264,6 +1264,7 @@
     .btn-cta-ghost:hover { background:rgba(100,65,165,.06); border-color:rgba(100,65,165,.6); transform:translateY(-1px); }
     .btn-cta .icon-chrome { height:20px; width:20px; }
   </style>
+  <link rel="stylesheet" href="../css/pricing.css">
 </head>
 
 <body>
@@ -1539,73 +1540,172 @@
     </div>
   </section>
 
-  <!-- Pricing Section -->
-  <section class="pricing-section">
+  <!-- Pricing: same section on every page. Change a price on all of them together. -->
+  <section class="pc" id="pricing" aria-labelledby="pc-title">
     <div class="container">
-      <h2 class="text-center section-title">Our Subscription Plans</h2>
-      <p class="text-center text-muted mb-5">Flexible options to suit your business needs</p>
-
-      <div class="row justify-content-center">
-        <div class="col-lg-4 col-md-6">
-          <div class="pricing-card card">
-            <div class="pricing-header">
-              <h4 class="pricing-title text-white">Digital Marketing</h4>
-              <div class="pricing-price">₹25,000<span class="pricing-period">/month</span></div>
-              <p class="mb-0">Starting at ₹400/hour</p>
+      <div class="pc-head">
+        <h2 id="pc-title">Services and Prices</h2>
+        <p>Starting prices in rupees. You get a fixed quote before any work begins.</p>
+      </div>
+      <div class="pc-tabs" role="tablist" aria-label="Choose a service">
+        <button class="pc-tab active" id="pc-tab-web" type="button" role="tab" data-bs-toggle="pill" data-bs-target="#pc-web" aria-controls="pc-web" aria-selected="true">Websites</button>
+        <button class="pc-tab" id="pc-tab-seo" type="button" role="tab" data-bs-toggle="pill" data-bs-target="#pc-seo" aria-controls="pc-seo" aria-selected="false" tabindex="-1">SEO</button>
+        <button class="pc-tab" id="pc-tab-dm" type="button" role="tab" data-bs-toggle="pill" data-bs-target="#pc-dm" aria-controls="pc-dm" aria-selected="false" tabindex="-1">Digital Marketing</button>
+      </div>
+      <div class="tab-content">
+        <div class="tab-pane fade show active" id="pc-web" role="tabpanel" aria-labelledby="pc-tab-web">
+          <div class="row g-4">
+            <div class="col-lg-4">
+              <div class="pc-card">
+                <h3>Starter</h3>
+                <p class="pc-for">Small businesses</p>
+                <p class="pc-price"><small>from</small> ₹25,000<small></small></p>
+                <ul>
+                  <li>5 custom pages</li>
+                  <li>Responsive design</li>
+                  <li>Basic SEO setup</li>
+                  <li>Contact form</li>
+                </ul>
+                <a class="pc-btn" href="../start-a-project?service=web-development" aria-label="Start with Websites Starter">Start a Project</a>
+              </div>
             </div>
-            <div class="pricing-features">
-              <ul>
-                <li>Search Engine Optimization</li>
-                <li>Social Media Marketing</li>
-                <li>Web Design & Development</li>
-                <li>Pay-Per-Click Advertising</li>
-                <li>Email Marketing</li>
-              </ul>
-              <a href="../services/digital-marketing" class="btn btn-primary w-100 mt-3">Get Started</a>
+            <div class="col-lg-4">
+              <div class="pc-card">
+                <h3>Business</h3>
+                <p class="pc-for">Growing businesses</p>
+                <p class="pc-price"><small>from</small> ₹50,000<small></small></p>
+                <ul>
+                  <li>10 custom pages</li>
+                  <li>Responsive design</li>
+                  <li>Advanced SEO setup</li>
+                  <li>Contact form</li>
+                  <li>Basic e-commerce</li>
+                </ul>
+                <a class="pc-btn" href="../start-a-project?service=web-development" aria-label="Start with Websites Business">Start a Project</a>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="pc-card">
+                <h3>Premium</h3>
+                <p class="pc-for">Established businesses</p>
+                <p class="pc-price"><small>from</small> ₹90,000<small></small></p>
+                <ul>
+                  <li>Unlimited pages</li>
+                  <li>Full SEO optimisation</li>
+                  <li>Advanced forms</li>
+                  <li>Full e-commerce</li>
+                  <li>Custom CMS</li>
+                </ul>
+                <a class="pc-btn" href="../start-a-project?service=web-development" aria-label="Start with Websites Premium">Start a Project</a>
+              </div>
             </div>
           </div>
+          <p class="pc-note">One-time price per project. Custom web apps and portals start from ₹1,50,000.</p>
         </div>
-
-        <div class="col-lg-4 col-md-6">
-          <div class="pricing-card card popular">
-            <div class="pricing-header">
-              <h4 class="pricing-title text-white">Web Design</h4>
-              <div class="pricing-price">₹30,000<span class="pricing-period">/month</span></div>
-              <p class="mb-0">Starting at ₹800/hour</p>
+        <div class="tab-pane fade" id="pc-seo" role="tabpanel" aria-labelledby="pc-tab-seo">
+          <div class="row g-4">
+            <div class="col-lg-4">
+              <div class="pc-card">
+                <h3>Starter</h3>
+                <p class="pc-for">Starting out with SEO</p>
+                <p class="pc-price"><small>from</small> ₹25,000<small>/month</small></p>
+                <ul>
+                  <li>Keyword research</li>
+                  <li>On-page optimisation</li>
+                  <li>Technical SEO audit</li>
+                  <li>Monthly report</li>
+                </ul>
+                <a class="pc-btn" href="../start-a-project?service=seo" aria-label="Start with SEO Starter">Start a Project</a>
+              </div>
             </div>
-            <div class="pricing-features">
-              <ul>
-                <li>Mockup design</li>
-                <li>Responsive HTML</li>
-                <li>Media Optimisation</li>
-                <li>Content update</li>
-                <li>Hosting support</li>
-              </ul>
-              <a href="../services/web-design" class="btn btn-primary w-100 mt-3">Get Started</a>
+            <div class="col-lg-4">
+              <div class="pc-card">
+                <h3>Growth</h3>
+                <p class="pc-for">Ready to grow faster</p>
+                <p class="pc-price"><small>from</small> ₹40,000<small>/month</small></p>
+                <ul>
+                  <li>Everything in Starter</li>
+                  <li>Content strategy and creation</li>
+                  <li>Link building campaign</li>
+                  <li>Local SEO</li>
+                  <li>Report every two weeks</li>
+                </ul>
+                <a class="pc-btn" href="../start-a-project?service=seo" aria-label="Start with SEO Growth">Start a Project</a>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="pc-card">
+                <h3>Enterprise</h3>
+                <p class="pc-for">Established businesses</p>
+                <p class="pc-price"><small>from</small> ₹65,000<small>/month</small></p>
+                <ul>
+                  <li>Everything in Growth</li>
+                  <li>E-commerce SEO</li>
+                  <li>International SEO</li>
+                  <li>Competitor analysis</li>
+                  <li>Weekly strategy calls</li>
+                </ul>
+                <a class="pc-btn" href="../start-a-project?service=seo" aria-label="Start with SEO Enterprise">Start a Project</a>
+              </div>
             </div>
           </div>
+          <p class="pc-note">Prefer a one-time job? SEO audit from ₹5,000. Local SEO sprint from ₹12,000.</p>
         </div>
-
-        <div class="col-lg-4 col-md-6">
-          <div class="pricing-card card">
-            <div class="pricing-header">
-              <h4 class="pricing-title text-white">Website SEO</h4>
-              <div class="pricing-price">₹20,000<span class="pricing-period">/month</span></div>
-              <p class="mb-0">Starting at ₹1,600/hour</p>
+        <div class="tab-pane fade" id="pc-dm" role="tabpanel" aria-labelledby="pc-tab-dm">
+          <div class="row g-4">
+            <div class="col-lg-4">
+              <div class="pc-card">
+                <h3>Starter</h3>
+                <p class="pc-for">Small businesses</p>
+                <p class="pc-price"><small>from</small> ₹20,000<small>/month</small></p>
+                <ul>
+                  <li>SEO audit and strategy</li>
+                  <li>5 keywords</li>
+                  <li>2 social media platforms</li>
+                  <li>4 blog posts a month</li>
+                </ul>
+                <a class="pc-btn" href="../start-a-project?service=digital-marketing" aria-label="Start with Digital Marketing Starter">Start a Project</a>
+              </div>
             </div>
-            <div class="pricing-features">
-              <ul>
-                <li>On-page SEO</li>
-                <li>SEO Strategy (Persona)</li>
-                <li>Technical SEO</li>
-                <li>Social Signaling</li>
-                <li>Quality Backlinks</li>
-              </ul>
-              <a href="../services/website-seo" class="btn btn-primary w-100 mt-3">Get Started</a>
+            <div class="col-lg-4">
+              <div class="pc-card">
+                <h3>Growth</h3>
+                <p class="pc-for">Growing businesses</p>
+                <p class="pc-price"><small>from</small> ₹40,000<small>/month</small></p>
+                <ul>
+                  <li>Full SEO strategy</li>
+                  <li>15 keywords</li>
+                  <li>4 social media platforms</li>
+                  <li>8 blog posts a month</li>
+                  <li>PPC campaign management</li>
+                </ul>
+                <a class="pc-btn" href="../start-a-project?service=digital-marketing" aria-label="Start with Digital Marketing Growth">Start a Project</a>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="pc-card">
+                <h3>Enterprise</h3>
+                <p class="pc-for">Established businesses</p>
+                <p class="pc-price"><small>from</small> ₹65,000<small>/month</small></p>
+                <ul>
+                  <li>Full SEO optimisation</li>
+                  <li>30+ keywords</li>
+                  <li>All social media platforms</li>
+                  <li>12 blog posts a month</li>
+                  <li>Advanced PPC campaigns</li>
+                  <li>Email marketing automation</li>
+                </ul>
+                <a class="pc-btn" href="../start-a-project?service=digital-marketing" aria-label="Start with Digital Marketing Enterprise">Start a Project</a>
+              </div>
             </div>
           </div>
+          <p class="pc-note">Monthly plans.</p>
         </div>
       </div>
+      <ul class="pc-trust">
+        <li><i class="bi bi-globe2" aria-hidden="true"></i>Clients in 5 countries: India, US, Canada, Australia and Israel</li>
+        <li><i class="bi bi-star-fill" aria-hidden="true"></i>5.0 from 29 Freelancer.com reviews</li>
+      </ul>
     </div>
   </section>
 
