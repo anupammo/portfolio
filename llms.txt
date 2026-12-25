@@ -28,4 +28,6 @@
 - [About](https://anupammondal.in/about-us)
 - [Portfolio](https://anupammondal.in/portfolio)
 - [Start a project](https://anupammondal.in/start-a-project): send a short brief with goal, budget and timeline
+- [For US businesses](https://anupammondal.in/web-developer-for-us-businesses): US dollar prices, US client work and call times
+- [For Australian businesses](https://anupammondal.in/web-developer-for-australian-businesses): US dollar prices, Australian client work and call times
 - [Contact](https://anupammondal.in/contact): WhatsApp or call +91 94744 60058
