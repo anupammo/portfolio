@@ -32,190 +32,6 @@
         integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <style>
-        /* Hero section base */
-        .hero {
-            position: relative;
-            background: linear-gradient(135deg, var(--primary), var(--primary-light));
-            color: #fff;
-            overflow: hidden;
-        }
-
-        .hero:before {
-            content: '';
-            position: absolute;
-            top: -100px;
-            left: -100px;
-            width: 300px;
-            height: 300px;
-            border-radius: 50%;
-            background: rgba(255, 255, 255, 0.1);
-        }
-
-        .hero:after {
-            content: '';
-            position: absolute;
-            bottom: -100px;
-            right: -100px;
-            width: 300px;
-            height: 300px;
-            border-radius: 50%;
-            background: rgba(255, 255, 255, 0.1);
-        }
-
-        /* Glass effect wrapper */
-        .glass-effect {
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            /* border-radius: 1rem; */
-            padding: 2rem;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
-        }
-
-        /* Headline styling */
-        .hero h1 {
-            line-height: 1.3;
-            margin-bottom: 1rem;
-        }
-
-        .hero h1 .display-4 {
-            font-size: 3rem;
-            color: #fff;
-        }
-
-        .hero h1 strong.text-dark {
-            color: #ffc107;
-        }
-
-        /* Paragraph styling */
-        .hero p {
-            color: #f0f0f0;
-            font-size: 1rem;
-            max-width: 700px;
-        }
-
-        /* Lead paragraph */
-        .hero .lead {
-            font-size: 1.1rem;
-            color: #fff;
-        }
-
-        /* Button styling */
-        .hero .btn {
-            font-weight: 500;
-            border: 2px solid #fff;
-            transition: all 0.3s ease;
-        }
-
-        .hero .btn:hover {
-            background-color: #fff;
-            color: var(--primary);
-            transform: translateY(-2px);
-        }
-
-        /* Image styling */
-        .hero img.card {
-            border-radius: 1rem;
-            transition: transform 0.4s ease, box-shadow 0.4s ease;
-        }
-
-        .hero img.card:hover {
-            transform: scale(1.05);
-            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
-        }
-
-        /* Responsive tweaks */
-        @media (max-width: 768px) {
-            .hero h1 .display-4 {
-                font-size: 2.2rem;
-            }
-
-            .hero .btn {
-                width: 100%;
-                margin-bottom: 0.5rem;
-            }
-
-            .hero img.card {
-                width: 100%;
-                margin-bottom: 1rem;
-            }
-        }
-
-        .card {
-            position: relative;
-            border-radius: 1rem;
-            overflow: hidden;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
-        }
-
-        .card-img-top {
-            width: 100%;
-            height: auto;
-            object-fit: cover;
-            display: block;
-            transition: transform 0.4s ease;
-        }
-
-        .card:hover .card-img-top {
-            transform: scale(1.05);
-        }
-
-        /* Overlay effect using absolute positioning */
-        .card-body.blog-bottom {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            padding: 1rem;
-            background: linear-gradient(to top, rgb(0 0 0), rgba(0, 0, 0, 0));
-            color: #fff;
-            z-index: 2;
-            border-bottom-left-radius: 1rem;
-            border-bottom-right-radius: 1rem;
-            transition: background 0.3s ease;
-        }
-
-        /* Optional glass effect */
-        .glass-effect {
-            backdrop-filter: blur(8px);
-            -webkit-backdrop-filter: blur(8px);
-        }
-
-        /* Typography */
-        .card-body h2 {
-            font-size: 1.2rem;
-            font-weight: 600;
-            margin-bottom: 0.5rem;
-            color: #fff;
-        }
-
-        .card-body p {
-            font-size: 0.9rem;
-            color: #ddd;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        .card-body i {
-            color: #ffc107;
-        }
-
-        /* Link styling */
-        .nav-link {
-            text-decoration: none;
-            color: inherit;
-            position: relative;
-            z-index: 3;
-        }
-    </style>
-    <style>
         :root {
             --primary: #6441a5;
             --primary-light: #7d5cc1;
@@ -512,6 +328,70 @@
             font-size: 0.9rem;
         }
     </style>
+    <style>
+        /* Blog list page */
+        html { scroll-padding-top: 120px; }
+        @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+        .blog-hero { background: linear-gradient(135deg, #4e3280, #6441a5 60%, #7452b8); color: #fff; padding: 148px 0 56px; }
+        .blog-hero .container { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 56px; align-items: center; }
+        .blog-hero h1 { color: #fff; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin-bottom: 1rem; text-wrap: balance; }
+        .blog-hero .hero-text p { color: #f0eafa; font-size: 1.125rem; max-width: 34em; margin-bottom: 1.75rem; }
+        .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+        .hb { display: inline-flex; align-items: center; min-height: 48px; padding: 10px 24px; border-radius: 50px; border: 2px solid #fff; color: #fff; font-weight: 600; }
+        .hb:hover { background: #fff; color: #4e3280; }
+        .hb-main { background: #fff; color: #4e3280; }
+        .hb-main:hover { background: #efe8fb; border-color: #efe8fb; }
+        .hero-pick { display: block; background: #fff; color: #333; border-radius: 16px; overflow: hidden; box-shadow: 0 18px 40px rgba(26, 26, 46, .28); transition: transform .2s ease; }
+        .hero-pick:hover { color: #333; transform: translateY(-3px); }
+        .hero-pick img { display: block; width: 100%; height: auto; }
+        .pick-body { display: grid; gap: 4px; padding: 18px 20px 20px; }
+        .pick-body strong { color: #1a1a2e; font-size: 1.15rem; line-height: 1.3; }
+        .pick-label, .post-topic { color: #6441a5; font-size: .875rem; font-weight: 600; }
+
+        .blog-list { background: #f8f7fb; padding: 40px 0 72px; }
+        .topics { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+        .topics[hidden] { display: none; }
+        .topics button { min-height: 44px; padding: 8px 18px; border-radius: 50px; border: 1px solid #cfc4e6; background: #fff; color: #4e3280; font-weight: 600; }
+        .topics button span { font-weight: 400; margin-left: 4px; }
+        .topics button:hover { border-color: #6441a5; }
+        .topics button[aria-pressed="true"] { background: #6441a5; border-color: #6441a5; color: #fff; }
+        .posts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+        .post { position: relative; display: flex; flex-direction: column; background: #fff; border: 1px solid #e6e1f0; border-radius: 16px; overflow: hidden; transition: box-shadow .2s ease, transform .2s ease; }
+        .post[hidden] { display: none; }
+        .post:hover { box-shadow: 0 14px 32px rgba(78, 50, 128, .16); transform: translateY(-3px); }
+        .post-img { aspect-ratio: 16 / 9; background: #efe8fb; border-bottom: 1px solid #e6e1f0; overflow: hidden; }
+        .post-img img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+        .post-body { display: flex; flex-direction: column; flex: 1; padding: 20px; }
+        .post-body p { margin: 0; }
+        .post h2 { font-size: 1.2rem; line-height: 1.35; margin: 6px 0 8px; }
+        .post h2 a { color: #1a1a2e; }
+        .post h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 16px; }
+        .post:hover h2 a { color: #6441a5; }
+        .post .post-sum { font-size: 1rem; line-height: 1.5; color: #4a4a5e; }
+        .post .post-date { margin-top: auto; padding-top: 16px; font-size: .875rem; color: #5f5f73; }
+        .post h2 a:focus-visible { outline: none; }
+        .post:focus-within:has(a:focus-visible), .hb:focus-visible, .hero-pick:focus-visible, .topics button:focus-visible { outline: 3px solid #ffc107; outline-offset: 3px; }
+        .blog-list .topics button:focus-visible, .post:focus-within:has(a:focus-visible) { outline-color: #1a1a2e; }
+        .post-cta { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; background: #4e3280; color: #fff; border-radius: 16px; padding: 32px 28px; }
+        .post-cta h2 { color: #fff; font-size: 1.5rem; margin-bottom: 10px; }
+        .post-cta p { color: #f0eafa; margin-bottom: 22px; }
+        header#header { background: #fff; }
+        .navbar .nav-link[aria-current="page"] { color: #6441a5; font-weight: 600; }
+        @media (max-width: 991px) {
+            .blog-hero .container { grid-template-columns: 1fr; gap: 32px; }
+            .hero-pick { max-width: 460px; }
+            .posts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+        }
+        @media (max-width: 640px) {
+            .blog-hero { padding: 124px 0 40px; }
+            .hero-pick { display: none; }
+            .posts { grid-template-columns: 1fr; }
+            .blog-list { padding: 28px 0 56px; }
+            .topics { gap: 8px; }
+            .topics button { padding: 8px 14px; }
+        }
+        @media (prefers-reduced-motion: reduce) { .post, .hero-pick { transition: none; } .post:hover, .hero-pick:hover { transform: none; } }
+    </style>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-VYYY10HF4L"></script>
     <script>
@@ -599,10 +479,10 @@
                               </ul>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link active" href="../contact">Contact</a>
+                                <a class="nav-link" href="../contact">Contact</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="../blog/">Blog</a>
+                                <a class="nav-link active" aria-current="page" href="../blog/">Blog</a>
                             </li>
                         </ul>
                         <!-- <a href="./contact" class="btn btn-primary ms-3">Get Started</a> -->
@@ -612,384 +492,201 @@
         </div>
     </header>
 
-    <section class="hero mt-5 pt-5">
-        <div class="glass--effect">
-            <div class="container py-5">
-                <div class="row">
-                    <div class="col-lg-8 col-md-6 col-12">
-                        <h1 class="text-white">
-                            <span class="d-block h3">Welcome to <strong>Blog</strong> of </span>
-                            <span class="fw-bold d-block display-4"><strong>Anupam</strong> Mondal
-                            </span>
-                            <span class="d-block h3 mt-3">Insights on <strong>Web Development</strong>
-                                & <strong>Digital Marketing</strong></span>
-                        </h1>
-                        <p class="fs-6 mt-4 mt-4">Explore expert insights and tips on web development, digital
-                            marketing, and more on Anupam Mondal's blog. Stay updated with the latest trends,
-                            strategies, and personal experiences to enhance your online presence.</p>
-                        <p class="lead fw-bold mb-4">Check out our expertise services</p>
-                        <ul class="nav">
-                            <li class="nav-item">
-                                <a class="btn btn-outline-light rounded-pill px-4 me-2 mb-2"
-                                    href="../services/web-design">Web Design</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="btn btn-outline-light rounded-pill px-4 me-2 mb-2"
-                                    href="../services/web-development">Web Development</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="btn btn-outline-light rounded-pill px-4 me-2 mb-2"
-                                    href="../services/digital-marketing">Digital Marketing</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="btn btn-outline-light rounded-pill px-4 me-2 mb-2"
-                                    href="../services/website-seo">Website SEO</a>
-                            </li>
-                        </ul>
-                        <div class="d-grid gap-2 d-md-flex justify-content-start">
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 col-12">
-                        <img class="card shadow border-0 mb-2 mx-auto" width="250"
-                            src="https://img.freepik.com/free-vector/digital-marketing-landing-page_33099-1726.jpg?uid=R1067383&ga=GA1.1.23435495.1733852500&semt=ais_hybrid"
-                            alt="">
-                        <img class="card shadow border-0 mb-2 float-end" width="250"
-                            src="https://img.freepik.com/free-vector/website-development-banner_33099-1687.jpg?uid=R1067383&ga=GA1.1.23435495.1733852500&semt=ais_hybrid"
-                            alt="">
-                    </div>
-                </div>
-            </div>
+    <main>
+    <section class="blog-hero">
+      <div class="container">
+        <div class="hero-text">
+          <h1>Web development, SEO and digital marketing guides</h1>
+          <p>Plain advice for business owners, from projects I've built myself. Learn what things cost, what to ask, and what to fix first.</p>
+          <div class="hero-btns">
+            <a class="hb hb-main" href="#posts">Browse the guides</a>
+            <a class="hb" href="../free-seo-audit">Get a free SEO audit</a>
+          </div>
         </div>
+        <a class="hero-pick" href="../blog/how-much-does-a-website-cost-in-india">
+          <img src="../image/blog/covers/how-much-does-a-website-cost-in-india.webp" alt="" width="740" height="416">
+          <span class="pick-body">
+            <span class="pick-label">Start here</span>
+            <strong>How much does a website cost in India?</strong>
+            <span>Real prices, not vague ranges <i class="bi bi-arrow-right" aria-hidden="true"></i></span>
+          </span>
+        </a>
+      </div>
     </section>
 
-    <section class="my-5">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card shadow lead my-3">
-                        <img src="../image/portfolio/seo-guru-website-audit-app.webp" class="card-img-top" width="740" height="400" style="height:auto;aspect-ratio:37/20;object-fit:cover;object-position:top" loading="lazy" alt="SEO Guru audit report showing a score and ranked fixes">
-                        <div class="card-body blog-bottom rounded-bottom glass-effect">
-                            <a href="../blog/seo-audit-checklist-2026" class="nav-link stretched-link">
-                                <h2 class="fs-5 mb-3">SEO Audit Checklist 2026: 26 Checks I Run on Every Page</h2>
-                                <p class="fs-6 mb-0">Anupam M · 21-12-2026</p>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card shadow lead my-3">
-                        <img src="../image/portfolio/fitly-family-health-app.webp" class="card-img-top" width="740" height="400" style="height:auto;aspect-ratio:37/20;object-fit:cover;object-position:top" loading="lazy" alt="Fitly family health app home page">
-                        <div class="card-body blog-bottom rounded-bottom glass-effect">
-                            <a href="../blog/pwa-vs-native-app-india" class="nav-link stretched-link">
-                                <h2 class="fs-5 mb-3">PWA vs Native App for Indian Businesses: What I Learned</h2>
-                                <p class="fs-6 mb-0">Anupam M · 21-12-2026</p>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card shadow lead my-3">
-                        <img src="../image/portfolio/zodiacsign-horoscope-app.webp" class="card-img-top" width="740" height="400" style="height:auto;aspect-ratio:37/20;object-fit:cover;object-position:top" loading="lazy" alt="ZodiacSign astrology app showing the Leo sign page">
-                        <div class="card-body blog-bottom rounded-bottom glass-effect">
-                            <a href="../blog/multilingual-website-hindi-bengali-english" class="nav-link stretched-link">
-                                <h2 class="fs-5 mb-3">How to Build a Website in Hindi, Bengali and English</h2>
-                                <p class="fs-6 mb-0">Anupam M · 21-12-2026</p>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card shadow lead my-3">
-                        <img src="../image/resortdesk/rd-owner-dashboard.webp" class="card-img-top" width="1600" height="1000" style="height:auto;aspect-ratio:37/20;object-fit:cover;object-position:top" loading="lazy" alt="ResortDesk owner dashboard with sample bookings">
-                        <div class="card-body blog-bottom rounded-bottom glass-effect">
-                            <a href="../blog/resort-booking-software-india-checklist" class="nav-link stretched-link">
-                                <h2 class="fs-5 mb-3">Resort Booking Software in India: 12-Point Buying Checklist</h2>
-                                <p class="fs-6 mb-0">Anupam M · 21-12-2026</p>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card shadow lead my-3">
-                        <img src="../image/portfolio/smart-seo-booster-audit-report.webp" class="card-img-top" width="740" height="400" style="height:auto;aspect-ratio:37/20;object-fit:cover;object-position:top" loading="lazy" alt="Smart SEO Booster audit report in the WordPress admin">
-                        <div class="card-body blog-bottom rounded-bottom glass-effect">
-                            <a href="../blog/nextjs-vs-wordpress-for-business" class="nav-link stretched-link">
-                                <h2 class="fs-5 mb-3">Next.js vs WordPress for Business: Which Should You Choose?</h2>
-                                <p class="fs-6 mb-0">Anupam M · 21-12-2026</p>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card shadow lead my-3">
-                        <img src="../image/portfolio/school-management-system-dashboard.webp" class="card-img-top" width="740" height="400" style="height:auto;aspect-ratio:37/20;object-fit:cover;object-position:top" loading="lazy" alt="School Management System admin dashboard built by Anupam Mondal">
-                        <div class="card-body blog-bottom rounded-bottom glass-effect">
-                            <a href="../blog/hire-freelance-full-stack-developer-india" class="nav-link stretched-link">
-                                <h2 class="fs-5 mb-3">How to Hire a Freelance Full-Stack Developer in India</h2>
-                                <p class="fs-6 mb-0">Anupam M · 21-12-2026</p>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card shadow lead my-3">
-                        <div class="card-img-top d-flex align-items-center justify-content-center text-center p-4"
-                            style="min-height:170px;background:linear-gradient(135deg,#4e3280,#6441a5);color:#fff;border-radius:.375rem .375rem 0 0;">
-                            <span class="fw-bold fs-5">How Much Does a Website Cost in India? (2027)</span>
-                        </div>
-                        <div class="card-body blog-bottom rounded-bottom glass-effect">
-                            <a href="../blog/how-much-does-a-website-cost-in-india" class="nav-link stretched-link">
-                                <table>
-                                    <tr>
-                                        <td>
-                                            <h2 class="fs-5 mb-3">How Much Does a Website Cost in India in 2027?</h2>
-                                            <p class="fs-6 mb-0 ps-3">
-                                                <span class="me-3">— Anupam M</span>
-                                                <i class="bi bi-calendar-check-fill"></i><span class="ps-1">26-12-2026</span>
-                                            </p>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card shadow lead my-3">
-                        <img src="../image/blog/the-benefits-of-using-bootstrap-5-for-web-development.png"
-                            class="card-img-top" alt="The Benefits of Using Bootstrap 5 for Web Development">
-                        <div class="card-body blog-bottom rounded-bottom glass-effect">
-                            <a href="../blog/benefits-of-using-bootstrap-5" class="nav-link stretched-link">
-                                <table>
-                                    <tr>
-                                        <td>
-                                            <h2 class="fs-5 mb-3">The Benefits of Using Bootstrap 5 for Web
-                                                Development</h2>
-                                            <p class="fs-6 mb-0 ps-3">
-                                                <span class="me-3">— Anupam M</span>
-                                                <i class="bi bi-calendar-check-fill"></i><span
-                                                    class="ps-1">02-04-2025</span>
-                                            </p>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card shadow lead my-3">
-                        <img src="../image/blog/comprehensive-seo-audit.png" class="card-img-top"
-                            alt="How to Conduct a Comprehensive SEO Audit">
-                        <div class="card-body blog-bottom rounded-bottom glass-effect">
-                            <a href="../blog/comprehensive-seo-audit" class="nav-link stretched-link">
-                                <table>
-                                    <tr>
-                                        <td>
-                                            <h2 class="fs-5 mb-3">How to Conduct a Comprehensive SEO Audit
-                                            </h2>
-                                            <p class="fs-6 mb-0 ps-3">
-                                                <span class="me-3">— Anupam M</span>
-                                                <i class="bi bi-calendar-check-fill"></i><span
-                                                    class="ps-1">02-04-2025</span>
-                                            </p>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card shadow lead my-3">
-                        <img src="../image/blog/effective-content-marketing-strategies-for-startups.png"
-                            class="card-img-top" alt="Effective Content Marketing Strategies for Startups">
-                        <div class="card-body blog-bottom rounded-bottom glass-effect">
-                            <a href="../blog/effective-content-marketing-strategies-for-startups"
-                                class="nav-link stretched-link">
-                                <table>
-                                    <tr>
-                                        <td>
-                                            <h2 class="fs-5 mb-3">Effective Content Marketing Strategies for
-                                                Startups</h2>
-                                            <p class="fs-6 mb-0 ps-3">
-                                                <span class="me-3">— Anupam M</span>
-                                                <i class="bi bi-calendar-check-fill"></i><span
-                                                    class="ps-1">02-04-2025</span>
-                                            </p>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card shadow lead my-3">
-                        <img src="../image/blog/the-future-of-digital-marketing-trends-to-watch.png"
-                            class="card-img-top" alt="The Future of Digital Marketing: Trends to Watch">
-                        <div class="card-body blog-bottom rounded-bottom glass-effect">
-                            <a href="../blog/future-of-digital-marketing" class="nav-link stretched-link">
-                                <table>
-                                    <tr>
-                                        <td>
-                                            <h2 class="fs-5 mb-3">The Future of Digital Marketing: Trends to
-                                                Watch</h2>
-                                            <p class="fs-6 mb-0 ps-3">
-                                                <span class="me-3">— Anupam M</span>
-                                                <i class="bi bi-calendar-check-fill"></i><span
-                                                    class="ps-1">12-04-2025</span>
-                                            </p>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card shadow lead my-3">
-                        <img src="../image/blog/how-to-create-high-converting-landing-pages.png" class="card-img-top"
-                            alt="How to Create High-Converting Landing Pages">
-                        <div class="card-body blog-bottom rounded-bottom glass-effect">
-                            <a href="../blog/how-to-create-high-converting-landing-pages"
-                                class="nav-link stretched-link">
-                                <table>
-                                    <tr>
-                                        <td>
-                                            <h2 class="fs-5 mb-3">How to Build a Landing Page That Gets Enquiries</h2>
-                                            <p class="fs-6 mb-0 ps-3">
-                                                <span class="me-3">— Anupam M</span>
-                                                <i class="bi bi-calendar-check-fill"></i><span
-                                                    class="ps-1">26-12-2026</span>
-                                            </p>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card shadow lead my-3">
-                        <img src="../image/blog/how-to-improve-website-load-speed-for-better-user-experience.png"
-                            class="card-img-top" alt="How to Improve Website Load Speed for Better User Experience">
-                        <div class="card-body blog-bottom rounded-bottom glass-effect">
-                            <a href="../blog/improve-website-load-speed" class="nav-link stretched-link">
-                                <table>
-                                    <tr>
-                                        <td>
-                                            <h2 class="fs-5 mb-3">How to Improve Website Load Speed for
-                                                Better User Experience</h2>
-                                            <p class="fs-6 mb-0 ps-3">
-                                                <span class="me-3">— Anupam M</span>
-                                                <i class="bi bi-calendar-check-fill"></i><span
-                                                    class="ps-1">12-04-2025</span>
-                                            </p>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card shadow lead my-3">
-                        <img src="../image/blog/optimize-website-for-mobile.png" class="card-img-top"
-                            alt="How to Optimize Your Website for Mobile Devices">
-                        <div class="card-body blog-bottom rounded-bottom glass-effect">
-                            <a href="../blog/optimize-website-for-mobile" class="nav-link stretched-link">
-                                <table>
-                                    <tr>
-                                        <td>
-                                            <h2 class="fs-5 mb-3">How to Optimize Your Website for Mobile
-                                                Devices</h2>
-                                            <p class="fs-6 mb-0 ps-3">
-                                                <span class="me-3">— Anupam M</span>
-                                                <i class="bi bi-calendar-check-fill"></i><span
-                                                    class="ps-1">12-04-2025</span>
-                                            </p>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card shadow lead my-3">
-                        <img src="../image/blog/how-to-stay-updated-with-the-latest-web-development-technologies.png"
-                            class="card-img-top" alt="How to Stay Updated with the Latest Web Development Technologies">
-                        <div class="card-body blog-bottom rounded-bottom glass-effect">
-                            <a href="../blog/stay-updated-with-web-development-technologies"
-                                class="nav-link stretched-link">
-                                <table>
-                                    <tr>
-                                        <td>
-                                            <h2 class="fs-5 mb-3">How to Stay Updated with the Latest Web
-                                                Development Technologies</h2>
-                                            <p class="fs-6 mb-0 ps-3">
-                                                <span class="me-3">— Anupam M</span>
-                                                <i class="bi bi-calendar-check-fill"></i><span
-                                                    class="ps-1">12-04-2025</span>
-                                            </p>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card shadow lead my-3">
-                        <img src="../image/blog/top-tools-for-Web-designers-and-developers.png" class="card-img-top"
-                            alt="Top Tools for Web Designers and Developers">
-                        <div class="card-body blog-bottom rounded-bottom glass-effect">
-                            <a href="../blog/top-tools-for-web-designers-and-developers"
-                                class="nav-link stretched-link">
-                                <table>
-                                    <tr>
-                                        <td>
-                                            <h2 class="fs-5 mb-3">Top Tools for Web Designers and Developers
-                                            </h2>
-                                            <p class="fs-6 mb-0 ps-3">
-                                                <span class="me-3">— Anupam M</span>
-                                                <i class="bi bi-calendar-check-fill"></i><span
-                                                    class="ps-1">12-04-2025</span>
-                                            </p>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card shadow lead my-3">
-                        <img src="../image/blog/ultimate-guide-seo-small-businesses.png" class="card-img-top"
-                            alt="The Ultimate Guide to SEO for Small Businesses">
-                        <div class="card-body blog-bottom rounded-bottom glass-effect">
-                            <a href="../blog/ultimate-guide-seo-small-businesses" class="nav-link stretched-link">
-                                <table>
-                                    <tr>
-                                        <td>
-                                            <h2 class="fs-5 mb-3">The Ultimate Guide to SEO for Small
-                                                Businesses</h2>
-                                            <p class="fs-6 mb-0 ps-3">
-                                                <span class="me-3">— Anupam M</span>
-                                                <i class="bi bi-calendar-check-fill"></i><span
-                                                    class="ps-1">12-04-2025</span>
-                                            </p>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <section class="blog-list" id="posts" aria-label="All guides">
+      <div class="container">
+        <div class="topics" role="group" aria-label="Filter guides by topic" hidden>
+          <button type="button" aria-pressed="true" data-topic="all">All <span>17</span></button>
+          <button type="button" aria-pressed="false" data-topic="planning">Planning a website <span>5</span></button>
+          <button type="button" aria-pressed="false" data-topic="development">Web development <span>6</span></button>
+          <button type="button" aria-pressed="false" data-topic="seo">SEO <span>3</span></button>
+          <button type="button" aria-pressed="false" data-topic="marketing">Marketing <span>3</span></button>
         </div>
+        <p class="visually-hidden" id="post-count" role="status"></p>
+        <ul class="posts">
+        <li class="post" data-topic="planning">
+          <div class="post-img"><img src="../image/blog/covers/how-much-does-a-website-cost-in-india.webp" alt="" width="740" height="416" decoding="async"></div>
+          <div class="post-body">
+            <p class="post-topic">Planning a website</p>
+            <h2><a href="../blog/how-much-does-a-website-cost-in-india">How Much Does a Website Cost in India in 2027?</a></h2>
+            <p class="post-sum">My real prices, first-year running costs and a checklist for comparing quotes.</p>
+            <p class="post-date">Updated <time datetime="2026-12-26">26 Dec 2026</time></p>
+          </div>
+        </li>
+        <li class="post" data-topic="marketing">
+          <div class="post-img"><img src="../image/blog/covers/how-to-create-high-converting-landing-pages.webp" alt="" width="740" height="416" decoding="async"></div>
+          <div class="post-body">
+            <p class="post-topic">Marketing</p>
+            <h2><a href="../blog/how-to-create-high-converting-landing-pages">How to Build a Landing Page That Gets Enquiries</a></h2>
+            <p class="post-sum">What to put on the page, in what order, and a real form I improved.</p>
+            <p class="post-date">Updated <time datetime="2026-12-26">26 Dec 2026</time></p>
+          </div>
+        </li>
+        <li class="post" data-topic="seo">
+          <div class="post-img"><img src="../image/portfolio/seo-guru-website-audit-app.webp" alt="" width="740" height="400" decoding="async"></div>
+          <div class="post-body">
+            <p class="post-topic">SEO</p>
+            <h2><a href="../blog/seo-audit-checklist-2026">SEO Audit Checklist 2026: 26 Checks I Run on Every Page</a></h2>
+            <p class="post-sum">Every check with its pass mark, including AI search crawlers.</p>
+            <p class="post-date">Updated <time datetime="2026-12-21">21 Dec 2026</time></p>
+          </div>
+        </li>
+        <li class="post" data-topic="planning">
+          <div class="post-img"><img src="../image/portfolio/school-management-system-dashboard.webp" alt="" width="740" height="400" loading="lazy" decoding="async"></div>
+          <div class="post-body">
+            <p class="post-topic">Planning a website</p>
+            <h2><a href="../blog/hire-freelance-full-stack-developer-india">How to Hire a Freelance Full-Stack Developer in India</a></h2>
+            <p class="post-sum">Nine questions to ask before you hire, and how to check the answers.</p>
+            <p class="post-date">Updated <time datetime="2026-12-21">21 Dec 2026</time></p>
+          </div>
+        </li>
+        <li class="post" data-topic="planning">
+          <div class="post-img"><img src="../image/portfolio/smart-seo-booster-audit-report.webp" alt="" width="740" height="400" loading="lazy" decoding="async"></div>
+          <div class="post-body">
+            <p class="post-topic">Planning a website</p>
+            <h2><a href="../blog/nextjs-vs-wordpress-for-business">Next.js vs WordPress for Business: Which Should You Choose?</a></h2>
+            <p class="post-sum">A plain comparison of cost, speed, SEO and upkeep.</p>
+            <p class="post-date">Updated <time datetime="2026-12-21">21 Dec 2026</time></p>
+          </div>
+        </li>
+        <li class="post" data-topic="planning">
+          <div class="post-img"><img src="../image/portfolio/fitly-family-health-app.webp" alt="" width="740" height="400" loading="lazy" decoding="async"></div>
+          <div class="post-body">
+            <p class="post-topic">Planning a website</p>
+            <h2><a href="../blog/pwa-vs-native-app-india">PWA vs Native App for Indian Businesses: What I Learned</a></h2>
+            <p class="post-sum">Lessons from building Fitly, and a simple way to decide.</p>
+            <p class="post-date">Updated <time datetime="2026-12-21">21 Dec 2026</time></p>
+          </div>
+        </li>
+        <li class="post" data-topic="planning">
+          <div class="post-img"><img src="../image/resortdesk/rd-owner-dashboard.webp" alt="" width="1600" height="1000" loading="lazy" decoding="async"></div>
+          <div class="post-body">
+            <p class="post-topic">Planning a website</p>
+            <h2><a href="../blog/resort-booking-software-india-checklist">Resort Booking Software in India: 12-Point Buying Checklist</a></h2>
+            <p class="post-sum">GST, UPI, meals, multi-night stays and staff access.</p>
+            <p class="post-date">Updated <time datetime="2026-12-21">21 Dec 2026</time></p>
+          </div>
+        </li>
+        <li class="post" data-topic="development">
+          <div class="post-img"><img src="../image/portfolio/zodiacsign-horoscope-app.webp" alt="" width="740" height="400" loading="lazy" decoding="async"></div>
+          <div class="post-body">
+            <p class="post-topic">Web development</p>
+            <h2><a href="../blog/multilingual-website-hindi-bengali-english">How to Build a Website in Hindi, Bengali and English</a></h2>
+            <p class="post-sum">URLs, translation, fonts and dates: lessons from ZodiacSign.</p>
+            <p class="post-date">Updated <time datetime="2026-12-21">21 Dec 2026</time></p>
+          </div>
+        </li>
+        <li class="post" data-topic="development">
+          <div class="post-img"><img src="../image/blog/covers/improve-website-load-speed.webp" alt="" width="740" height="416" loading="lazy" decoding="async"></div>
+          <div class="post-body">
+            <p class="post-topic">Web development</p>
+            <h2><a href="../blog/improve-website-load-speed">How to Improve Website Load Speed for Better User Experience</a></h2>
+            <p class="post-sum">Images, code, caching, hosting and Core Web Vitals.</p>
+            <p class="post-date">Updated <time datetime="2026-05-16">16 May 2026</time></p>
+          </div>
+        </li>
+        <li class="post" data-topic="development">
+          <div class="post-img"><img src="../image/blog/covers/optimize-website-for-mobile.webp" alt="" width="740" height="416" loading="lazy" decoding="async"></div>
+          <div class="post-body">
+            <p class="post-topic">Web development</p>
+            <h2><a href="../blog/optimize-website-for-mobile">How to Optimize Your Website for Mobile Devices</a></h2>
+            <p class="post-sum">Responsive layouts, speed, menus and touch-friendly design.</p>
+            <p class="post-date">Updated <time datetime="2026-05-16">16 May 2026</time></p>
+          </div>
+        </li>
+        <li class="post" data-topic="seo">
+          <div class="post-img"><img src="../image/blog/covers/comprehensive-seo-audit.webp" alt="" width="740" height="416" loading="lazy" decoding="async"></div>
+          <div class="post-body">
+            <p class="post-topic">SEO</p>
+            <h2><a href="../blog/comprehensive-seo-audit">How to Conduct a Comprehensive SEO Audit</a></h2>
+            <p class="post-sum">A step-by-step look at technical, on-page, content and link checks.</p>
+            <p class="post-date">Updated <time datetime="2026-05-16">16 May 2026</time></p>
+          </div>
+        </li>
+        <li class="post" data-topic="seo">
+          <div class="post-img"><img src="../image/blog/covers/ultimate-guide-seo-small-businesses.webp" alt="" width="740" height="416" loading="lazy" decoding="async"></div>
+          <div class="post-body">
+            <p class="post-topic">SEO</p>
+            <h2><a href="../blog/ultimate-guide-seo-small-businesses">The Ultimate Guide to SEO for Small Businesses</a></h2>
+            <p class="post-sum">The basics of getting found on Google when you run a small business.</p>
+            <p class="post-date">Updated <time datetime="2026-05-16">16 May 2026</time></p>
+          </div>
+        </li>
+        <li class="post" data-topic="marketing">
+          <div class="post-img"><img src="../image/blog/covers/effective-content-marketing-strategies-for-startups.webp" alt="" width="740" height="416" loading="lazy" decoding="async"></div>
+          <div class="post-body">
+            <p class="post-topic">Marketing</p>
+            <h2><a href="../blog/effective-content-marketing-strategies-for-startups">Effective Content Marketing Strategies for Startups</a></h2>
+            <p class="post-sum">From audience research to formats, channels and measurement.</p>
+            <p class="post-date">Updated <time datetime="2026-05-16">16 May 2026</time></p>
+          </div>
+        </li>
+        <li class="post" data-topic="marketing">
+          <div class="post-img"><img src="../image/blog/covers/future-of-digital-marketing.webp" alt="" width="740" height="416" loading="lazy" decoding="async"></div>
+          <div class="post-body">
+            <p class="post-topic">Marketing</p>
+            <h2><a href="../blog/future-of-digital-marketing">The Future of Digital Marketing: Trends to Watch</a></h2>
+            <p class="post-sum">AI, video, social commerce and personalization.</p>
+            <p class="post-date">Updated <time datetime="2026-05-16">16 May 2026</time></p>
+          </div>
+        </li>
+        <li class="post" data-topic="development">
+          <div class="post-img"><img src="../image/blog/covers/benefits-of-using-bootstrap-5.webp" alt="" width="740" height="416" loading="lazy" decoding="async"></div>
+          <div class="post-body">
+            <p class="post-topic">Web development</p>
+            <h2><a href="../blog/benefits-of-using-bootstrap-5">The Benefits of Using Bootstrap 5 for Web Development</a></h2>
+            <p class="post-sum">How its grid and ready-made components speed up responsive sites.</p>
+            <p class="post-date">Updated <time datetime="2026-05-16">16 May 2026</time></p>
+          </div>
+        </li>
+        <li class="post" data-topic="development">
+          <div class="post-img"><img src="../image/blog/covers/top-tools-for-web-designers-and-developers.webp" alt="" width="740" height="416" loading="lazy" decoding="async"></div>
+          <div class="post-body">
+            <p class="post-topic">Web development</p>
+            <h2><a href="../blog/top-tools-for-web-designers-and-developers">Top Tools for Web Designers and Developers</a></h2>
+            <p class="post-sum">Tools for design, code, collaboration and deployment.</p>
+            <p class="post-date">Updated <time datetime="2026-05-16">16 May 2026</time></p>
+          </div>
+        </li>
+        <li class="post" data-topic="development">
+          <div class="post-img"><img src="../image/blog/covers/stay-updated-with-web-development-technologies.webp" alt="" width="740" height="416" loading="lazy" decoding="async"></div>
+          <div class="post-body">
+            <p class="post-topic">Web development</p>
+            <h2><a href="../blog/stay-updated-with-web-development-technologies">How to Stay Updated with the Latest Web Development Technologies</a></h2>
+            <p class="post-sum">News sources, communities, courses and practice projects.</p>
+            <p class="post-date">Updated <time datetime="2026-05-16">16 May 2026</time></p>
+          </div>
+        </li>
+        <li class="post-cta">
+          <h2>Have a project in mind?</h2>
+          <p>Tell me what you need and I'll reply with clear next steps and a price.</p>
+          <a class="hb hb-main" href="../start-a-project">Get a free quote</a>
+        </li>
+        </ul>
+      </div>
     </section>
+    </main>
 
     <!-- Footer -->
     <footer>
@@ -1078,6 +775,21 @@
         (function(){
             const y = document.getElementById("current-year");
             if (y) y.textContent = new Date().getFullYear();
+        })();
+    </script>
+    <script>
+        (function () {
+            var bar = document.querySelector('.topics'), posts = document.querySelectorAll('.post'), count = document.getElementById('post-count');
+            if (!bar) return;
+            bar.hidden = false;
+            bar.addEventListener('click', function (e) {
+                var btn = e.target.closest('button');
+                if (!btn) return;
+                var topic = btn.dataset.topic, shown = 0;
+                bar.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+                posts.forEach(function (p) { p.hidden = topic !== 'all' && p.dataset.topic !== topic; if (!p.hidden) shown++; });
+                count.textContent = shown + ' guides shown';
+            });
         })();
     </script>
 </body>
