@@ -9,6 +9,7 @@
 - [SEO Guru](https://anupammondal.in/apps/seo-guru): 26-point SEO audit, ranked fixes with code, Core Web Vitals, broken links and branded PDF reports. Free, no account needed. Live at https://seoguru.anupammondal.in
 - [Fitly](https://anupammondal.in/apps/fitly): Family health app for India: daily habits, 16 calculators and calories for 184+ Indian foods. Works offline. Live at https://fitly.anupammondal.in
 - [ZodiacSign](https://anupammondal.in/apps/zodiacsign): Horoscopes, Panchang, Kundli and compatibility in English, Hindi and Bengali. Live at https://zodiac.anupammondal.in
+- [Wheelguru](https://anupammondal.in/apps/wheelguru): Bike and scooter prices in India, each with a source and a checked date, plus comparison, EMI and fuel cost tools in English, Hindi and Bengali. Live at https://wheelguru.anupammondal.in
 
 ## Services
 - [Web design](https://anupammondal.in/services/web-design)
